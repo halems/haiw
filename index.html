@@ -1,0 +1,1019 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="referrer" content="no-referrer">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+    <title>Tempahan Booth Dibuka | Absolut Bazaar Singapore 2026</title>
+
+    <meta name="description" content="Tempahan Booth Kini Dibuka! Sertai Absolut Bazaar Singapore 2026 (6-8 Mac) di Singapore Expo Hall 4. Pesta Makanan Halal, Bazaar Raya & Ramadan Terbesar. Tempat terhad!">
+    <meta name="keywords" content="Absolut Bazaar, Singapore 2026, Sewa Tapak, Booth Booking, Ramadan Bazaar, Bazaar Raya, Melayu Bazaar, Singapore Expo, Halal Food Festival, Evento, ABGR, Bazaar Singapura, Aidilfitri 2026">
+    <meta name="author" content="Absolut Bazaar">
+    <meta name="robots" content="index, follow">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Tempahan Booth Dibuka! 🇸🇬 - Absolut Bazaar SG 2026">
+    <meta property="og:description" content="📍 6-8 Mac 2026 @ Singapore Expo Hall 4. Rebut peluang berniaga di Bazaar Raya & Ramadan terbesar! Klik sini untuk pilih booth.">
+    <meta property="og:site_name" content="Absolut Bazaar Singapore">
+    <meta property="og:image" content="https://ahboy.com/wp-content/uploads/2024/12/Absolut-Bazaar-2025-Singapore-2025-Absolut-Ramadan-Bazaar-di-Singapura.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tempahan Booth Dibuka! 🇸🇬 - Absolut Bazaar SG 2026">
+    <meta name="twitter:description" content="Sertai kami di Singapore Expo, 6-8 Mac 2026. Bazaar Raya & Makanan Halal Paling Havoc! Tempah sekarang.">
+    <meta name="twitter:image" content="https://ahboy.com/wp-content/uploads/2024/12/Absolut-Bazaar-2025-Singapore-2025-Absolut-Ramadan-Bazaar-di-Singapura.jpg">
+
+    <link rel="icon" type="image/png" href="https://i.imgur.com/bEd62zX.png">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="https://www.youtube.com/iframe_api"></script>
+
+    <script defer src="https://cdn.jsdelivr.net/npm/@alpinejs/collapse@3.x.x/dist/cdn.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+    <style>
+        :root {
+            --bg-color: #FFF0F5; --text-main: #333; --text-pink: #db2777;
+            --shadow-light: #ffffff; --shadow-dark: #dcbcc6;
+            --col-retail-inter: #808080; --col-retail-corner: #FFD700; 
+            --col-retail-bare: #FFDAB9; --col-fnb-in-inter: #32CD32;  
+            --col-fnb-in-corner: #006400; --col-fnb-out-inter: #FF00FF;
+            --col-fnb-out-corner: #00FFFF; --col-sold-fill: #f9a8d4; 
+            --col-sold-stroke: #f87171;
+        }
+
+        body { font-family: 'Poppins', sans-serif; background-color: var(--bg-color); color: var(--text-main); overflow-x: hidden; overflow-y: auto; cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='%23db2777' stroke='white' stroke-width='2'%3E%3Cpath d='M2 2l7.5 19.5 3.5-8.5 8.5-3.5z'/%3E%3C/svg%3E"), auto !important; }
+        button, .booth, a, input, select, textarea { cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='%23be185d' stroke='white' stroke-width='2'%3E%3Cpath d='M10 2l-1.5 6h-5.5l4.5 4-2 6 5.5-3.5 5.5 3.5-2-6 4.5-4h-5.5z'/%3E%3C/svg%3E"), pointer !important; }
+
+        /* HONEYPOT CSS */
+        .perangkap-diam { opacity: 0; position: absolute; top: 0; left: 0; height: 0; width: 0; z-index: -1; pointer-events: none; }
+
+        /* NEUMORPHISM */
+        .neu-panel { background: var(--bg-color); border-radius: 20px; box-shadow: 10px 10px 20px var(--shadow-dark), -10px -10px 20px var(--shadow-light); border: 1px solid rgba(255,255,255,0.2); }
+        .neu-pressed { background: var(--bg-color); box-shadow: inset 6px 6px 10px var(--shadow-dark), inset -6px -6px 10px var(--shadow-light); border-radius: 15px; }
+        .neu-btn { background: var(--bg-color); border: none; border-radius: 12px; color: var(--text-pink); box-shadow: 6px 6px 12px var(--shadow-dark), -6px -6px 12px var(--shadow-light); transition: all 0.2s ease; }
+        .neu-btn:hover { transform: translateY(-2px); }
+        .neu-btn.active { box-shadow: inset 4px 4px 8px var(--shadow-dark), inset -4px -4px 8px var(--shadow-light); color: #be185d; transform: translateY(0); }
+        .neu-btn-primary { background: #db2777; color: white; border-radius: 12px; border: none; box-shadow: 6px 6px 12px #b01f5f, -6px -6px 12px #ff6eb3; transition: all 0.2s ease; }
+        .neu-btn-primary:hover { transform: translateY(-2px); background: #be185d; }
+        .neu-circle { width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: var(--bg-color); color: var(--text-pink); box-shadow: 5px 5px 10px var(--shadow-dark), -5px -5px 10px var(--shadow-light); }
+        .neu-input { background: var(--bg-color); border: none; border-radius: 8px; box-shadow: inset 4px 4px 8px var(--shadow-dark), inset -4px -4px 8px var(--shadow-light); padding: 12px; outline: none; width: 100%; }
+        .neu-modal-overlay { background: rgba(255, 240, 245, 0.6); backdrop-filter: blur(8px); }
+        .logo-container { background: linear-gradient(145deg, #db2777, #be185d); border-radius: 50%; padding: 8px; box-shadow: 5px 5px 10px var(--shadow-dark), -5px -5px 10px var(--shadow-light); display: flex; align-items: center; justify-content: center; }
+
+        /* MARQUEE UPDATED FOR SMOOTHNESS */
+        .marquee-wrapper { 
+            overflow: hidden; 
+            white-space: nowrap; 
+            position: relative; 
+            mask-image: linear-gradient(to right, transparent, black 5%, black 95%, transparent); 
+            -webkit-mask-image: linear-gradient(to right, transparent, black 5%, black 95%, transparent);
+            width: 100%;
+        }
+        .marquee-track { 
+            display: flex; 
+            width: max-content; 
+            gap: 4rem; /* Jarak lebih luas supaya tak semak */
+            animation: scroll 35s linear infinite; /* Speed dipelahankan supaya smooth */
+            will-change: transform; /* Paksa guna GPU PC */
+        }
+        .marquee-track:hover { animation-play-state: paused; }
+        @keyframes scroll { 
+            0% { transform: translateX(0); } 
+            100% { transform: translateX(-50%); } 
+        }
+        .partner-logo { height: 60px; width: 120px; background: #f8e7ee; border-radius: 10px; display: flex; align-items: center; justify-content: center; color: #db2777; font-weight: 600; font-size: 0.8rem; box-shadow: 4px 4px 8px var(--shadow-dark), -4px -4px 8px var(--shadow-light); opacity: 0.8; transition: all 0.3s; flex-shrink: 0; }
+        .partner-logo:hover { opacity: 1; transform: scale(1.05); }
+
+        /* BOOTH STYLES */
+        .booth { transition: fill 0.3s ease, stroke 0.3s ease; cursor: pointer; stroke: #000; stroke-width: 1px; fill: #FFFFFF; }
+        .booth:hover { stroke: #db2777 !important; stroke-width: 4px !important; z-index: 100; }
+        .booth.price-2500, .booth.price-2500 .cls-3, .booth.price-2500 rect { fill: var(--col-retail-inter) !important; }
+        .booth.price-2800, .booth.price-2800 .cls-3, .booth.price-2800 rect { fill: var(--col-retail-corner) !important; }
+        .booth.price-1800, .booth.price-1800 .cls-3, .booth.price-1800 rect { fill: var(--col-retail-bare) !important; }
+        .booth.price-3200, .booth.price-3200 .cls-3, .booth.price-3200 rect { fill: var(--col-fnb-in-inter) !important; }
+        .booth.price-3500, .booth.price-3500 .cls-3, .booth.price-3500 rect { fill: var(--col-fnb-in-corner) !important; }
+        .booth.price-3300, .booth.price-3300 .cls-3, .booth.price-3300 rect { fill: var(--col-fnb-out-inter) !important; }
+        .booth.price-3600, .booth.price-3600 .cls-3, .booth.price-3600 rect { fill: var(--col-fnb-out-corner) !important; }
+        .booth.status-sold, .booth.status-booked, .booth.status-fullypaid { fill: var(--col-sold-fill) !important; stroke: var(--col-sold-stroke) !important; stroke-width: 2px !important; stroke-dasharray: 4,2; opacity: 1 !important; cursor: not-allowed; }
+        .booth.status-sold rect, .booth.status-sold path, .booth.status-sold .cls-3 { fill: var(--col-sold-fill) !important; stroke: var(--col-sold-stroke) !important; }
+        .booth.status-available { stroke: #000; stroke-width: 1px; }
+        .booth.selected { fill: #db2777 !important; stroke: white !important; stroke-width: 3px !important; filter: drop-shadow(0 0 8px rgba(219, 39, 119, 0.6)); animation: selectedGlow 2s ease-in-out infinite; }
+        .booth.searched { animation: attentionSeeker 0.6s ease-in-out infinite !important; z-index: 50 !important; }
+        @keyframes attentionSeeker { 0%, 100% { fill: #db2777 !important; stroke: #ffffff !important; stroke-width: 3px !important; filter: drop-shadow(0 0 5px rgba(219, 39, 119, 0.8)); } 50% { fill: #fbbf24 !important; stroke: #db2777 !important; stroke-width: 5px !important; filter: drop-shadow(0 0 15px rgba(251, 191, 36, 0.9)); transform: scale(1.02); } }
+        @keyframes selectedGlow { 0% { filter: drop-shadow(0 0 5px rgba(219, 39, 119, 0.6)); } 50% { filter: drop-shadow(0 0 15px rgba(219, 39, 119, 0.9)); } 100% { filter: drop-shadow(0 0 5px rgba(219, 39, 119, 0.6)); } }
+        
+        .tooltip { position: fixed; z-index: 100; background: rgba(26, 26, 46, 0.95); color: white; padding: 12px; border-radius: 12px; font-size: 12px; pointer-events: none; border: 1px solid #db2777; transform: translate(-50%, -110%); box-shadow: 0 4px 20px rgba(0,0,0,0.4); transition: opacity 0.15s ease; }
+        .notification-toast { position: fixed; top: 90px; right: 20px; z-index: 200; background: #FFF0F5; border-radius: 16px; padding: 16px 24px; box-shadow: 8px 8px 16px #dcbcc6, -8px -8px 16px #ffffff; border: 1px solid rgba(255,255,255,0.5); display: flex; align-items: center; gap: 15px; transform: translateX(150%); transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); max-width: 350px; }
+        .notification-toast.show { transform: translateX(0); }
+        .notification-toast i { font-size: 1.5rem; }
+        .footer-bg { background: #db2777; color: white; }
+        .social-media-icons { display: flex; flex-direction: row; gap: 12px; }
+        .neu-icon-btn { width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: var(--bg-color); box-shadow: 5px 5px 10px #bda3ad, -5px -5px 10px #ffffff; color: #db2777; text-decoration: none; transition: all 0.2s ease; }
+        .cls-1{fill:#fff;} .cls-2 { font-family: 'Poppins', sans-serif; font-size: 5px; font-weight: 300 !important; fill: #1a1a1a; stroke: none !important; letter-spacing: 0.5px; } .cls-3{fill:none;stroke:#070707;stroke-miterlimit:10;}
+        [x-cloak] { display: none !important; }
+        .sound-toggle { position: fixed; bottom: 20px; left: 20px; z-index: 90; width: 50px; height: 50px; border-radius: 50%; background: #db2777; color: white; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 15px rgba(219, 39, 119, 0.4); cursor: pointer; transition: all 0.3s; border: 2px solid white; }
+        .sound-toggle:hover { transform: scale(1.1); } .sound-toggle.muted { background: #64748b; }
+    </style>
+</head>
+
+<body x-data="boothSystem()" x-init="initSystem()" class="min-h-screen flex flex-col">
+
+    <div id="player" class="hidden"></div>
+    <button @click="toggleSound" :class="isMuted ? 'muted' : ''" class="sound-toggle"><i :class="isMuted ? 'fa-volume-mute' : 'fa-music'" class="fas text-lg"></i></button>
+
+    <div :class="notification.visible ? 'show' : ''" class="notification-toast">
+        <div class="neu-circle w-10 h-10 flex-shrink-0 text-pink-600"><i :class="notification.icon"></i></div>
+        <div><div class="font-bold text-pink-700 text-sm uppercase tracking-wide" x-text="notification.title"></div><div class="text-xs text-gray-600 font-medium" x-text="notification.message"></div></div>
+    </div>
+
+    <div x-show="modals.welcome" class="fixed inset-0 neu-modal-overlay z-[60] flex items-center justify-center p-4" x-cloak>
+        <div class="neu-panel max-w-lg w-full p-8 relative animate-fade-in-up bg-white max-h-[90vh] overflow-y-auto">
+            <div class="text-center mb-6">
+                <div class="inline-block p-4 rounded-2xl bg-gradient-to-br from-pink-500 to-pink-700 shadow-xl mb-4 transform hover:scale-105 transition">
+                    <img src="https://i.imgur.com/uikzokX.png" alt="Absolut Bazaar" class="h-12 w-auto">
+                </div>
+                <h2 class="text-2xl font-bold text-gray-800" x-text="t('welcome')"></h2>
+                <p class="text-pink-600 font-medium text-sm mt-1">Absolut Bazaar Singapore 2026</p>
+            </div>
+            <div class="space-y-4 mb-8">
+                <div class="flex items-center gap-4"><div class="neu-circle w-10 h-10 flex-shrink-0 font-bold text-sm">1</div><div class="text-sm text-gray-700" x-html="t('step1')"></div></div>
+                <div class="flex items-center gap-4"><div class="neu-circle w-10 h-10 flex-shrink-0 font-bold text-sm">2</div><div class="text-sm text-gray-700" x-html="t('step2')"></div></div>
+                <div class="flex items-center gap-4"><div class="neu-circle w-10 h-10 flex-shrink-0 font-bold text-sm">3</div><div class="text-sm text-gray-700" x-html="t('step3')"></div></div>
+                <div class="flex items-start gap-4">
+                    <div class="neu-circle w-10 h-10 flex-shrink-0 font-bold text-sm">4</div>
+                    <div class="text-sm text-gray-700 pt-2"><span x-html="t('step4')"></span> <a href="https://absolut.interactivelink.site/sfa" target="_blank" class="text-pink-500 underline block mt-1 hover:text-pink-700" x-text="t('moreDetails')"></a></div>
+                </div>
+                <div class="flex items-start gap-4">
+                    <div class="neu-circle w-10 h-10 flex-shrink-0 font-bold text-sm">5</div>
+                    <div class="text-sm text-gray-700 pt-2" x-html="t('step5')"></div>
+                </div>
+                <div class="flex items-start gap-4" x-data="{ open: false }">
+                    <div class="neu-circle w-10 h-10 flex-shrink-0 font-bold text-sm">6</div>
+                    <div class="w-full pt-2">
+                        <button @click="open = !open" class="flex items-center justify-between w-full text-sm font-bold text-gray-800 hover:text-pink-600 transition"><span x-text="t('schedule')"></span><i :class="open ? 'fa-chevron-up' : 'fa-chevron-down'" class="fas text-xs"></i></button>
+                        <div x-show="open" x-collapse class="mt-2 text-xs text-gray-600 space-y-2 bg-pink-50 p-3 rounded-lg border border-pink-100">
+                            <div><span class="font-bold text-pink-700">📍 6 March:</span> 12pm - 2am</div>
+                            <div><span class="font-bold text-pink-700">📍 7 March:</span> 10am - 2am</div>
+                            <div><span class="font-bold text-pink-700">📍 8 March:</span> 10am - 10pm</div>
+                            <div class="italic text-pink-600 pt-1 border-t border-pink-200 mt-1 font-semibold">*F&B starts 3pm daily</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button @click="closeWelcome" class="w-full py-4 neu-btn-primary font-bold text-lg shadow-lg" x-text="t('understand')"></button>
+        </div>
+    </div>
+
+    <header class="sticky top-0 z-40 py-3 bg-[#FFF0F5] shadow-sm flex-none">
+        <div class="max-w-7xl mx-auto px-4 flex justify-between items-center">
+            <div class="flex items-center">
+                <div class="logo-container mr-3"><img src="https://i.imgur.com/uikzokX.png" alt="Logo" class="h-8 w-auto"></div>
+                <div>
+                    <h1 class="text-lg font-bold leading-tight text-pink-600">Absolut Bazaar Singapore 2026</h1>
+                    <p class="text-gray-500 text-xs font-semibold">6 - 8 MARCH 2026</p>
+                    <div class="flex items-center gap-3 mt-0.5">
+                        <a href="https://maps.app.goo.gl/6vjK4poygptAracS6" target="_blank" class="text-pink-500 text-[10px] font-bold hover:underline hover:text-pink-700 flex items-center gap-1"><i class="fas fa-map-marker-alt"></i> Hall 4, Singapore Expo</a>
+                        <button @click="modals.welcome = true" class="text-pink-500 text-[10px] font-bold hover:underline hover:text-pink-700 flex items-center gap-1 border-l border-pink-300 pl-3"><i class="fas fa-question-circle"></i> <span x-text="t('help')"></span></button>
+                    </div>
+                </div>
+            </div>
+            <div class="flex items-center gap-3">
+                <button @click="toggleLang()" class="neu-btn px-3 py-1 text-xs font-bold w-12 text-center" x-text="lang === 'en' ? 'BM' : 'EN'"></button>
+                <div x-show="selectedBooths.length > 0" x-transition class="neu-pressed px-4 py-2 rounded-full text-xs font-bold flex items-center text-pink-600"><span x-text="selectedBooths.length + '/2 ' + t('selected')"></span></div>
+            </div>
+        </div>
+    </header>
+
+    <div class="py-4 flex-none">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-center items-center gap-4 px-4">
+            <div class="relative w-full max-w-xs order-2 md:order-1 flex gap-2">
+                <input type="text" x-model="searchQuery" @keyup.enter="searchBooth" :placeholder="t('searchPlaceholder')" class="neu-input uppercase font-bold text-pink-600 w-full">
+                <button @click="searchBooth" class="neu-btn bg-pink-600 text-white w-12 flex justify-center items-center font-bold hover:bg-pink-700 active:scale-95 transition"><i class="fas fa-search"></i></button>
+            </div>
+            <div class="flex gap-4 order-1 md:order-2">
+                <button @click="switchZone('indoor')" :class="currentZone === 'indoor' ? 'neu-btn active' : 'neu-btn'" class="px-6 py-3 rounded-xl font-bold text-sm" x-text="t('indoor')"></button>
+                <button @click="switchZone('outdoor')" :class="currentZone === 'outdoor' ? 'neu-btn active' : 'neu-btn'" class="px-6 py-3 rounded-xl font-bold text-sm relative overflow-visible">
+                    <span x-text="t('outdoor')"></span>
+                    <span class="absolute -top-2 -right-2 bg-red-600 text-white text-[9px] px-2 py-0.5 rounded-full shadow-md font-bold animate-bounce z-10 border border-white">FULLY BOOKED</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <section class="mb-2 flex-none">
+        <h3 class="text-center text-xs font-bold text-gray-400 uppercase tracking-widest mb-2" x-text="t('partners')"></h3>
+        <div class="neu-pressed py-3 px-0 mx-2 overflow-hidden">
+            <div class="marquee-wrapper">
+                <div class="marquee-track">
+                     <div class="partner-logo overflow-hidden bg-white"><img src="https://i.imgur.com/Jipogdp.png" alt="Partner" class="w-full h-full object-cover"></div>
+                     <div class="partner-logo text-[10px] font-bold text-gray-400 text-center leading-tight">COMING<br>SOON</div>
+                     <div class="partner-logo text-[10px] font-bold text-gray-400 text-center leading-tight">COMING<br>SOON</div>
+                     <div class="partner-logo text-[10px] font-bold text-gray-400 text-center leading-tight">COMING<br>SOON</div>
+                     <div class="partner-logo text-[10px] font-bold text-gray-400 text-center leading-tight">COMING<br>SOON</div>
+                     
+                     <div class="partner-logo overflow-hidden bg-white"><img src="https://i.imgur.com/Jipogdp.png" alt="Partner" class="w-full h-full object-cover"></div>
+                     <div class="partner-logo text-[10px] font-bold text-gray-400 text-center leading-tight">COMING<br>SOON</div>
+                     <div class="partner-logo text-[10px] font-bold text-gray-400 text-center leading-tight">COMING<br>SOON</div>
+                     <div class="partner-logo text-[10px] font-bold text-gray-400 text-center leading-tight">COMING<br>SOON</div>
+                     <div class="partner-logo text-[10px] font-bold text-gray-400 text-center leading-tight">COMING<br>SOON</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main class="flex-1 w-full relative flex flex-col">
+        <div class="text-center mb-2 flex-none">
+            <button @click="showLegend = !showLegend" class="flex items-center gap-2 mx-auto text-xs font-bold text-gray-500 hover:text-pink-600 transition">
+                <span x-text="showLegend ? t('hideLegend') : t('showLegend')"></span><i :class="showLegend ? 'fa-chevron-up' : 'fa-chevron-down'" class="fas"></i>
+            </button>
+            <div x-show="showLegend" x-collapse class="mt-2 flex justify-center gap-4 text-xs flex-wrap px-4">
+                <template x-if="currentZone === 'indoor'">
+                    <div class="flex flex-wrap justify-center gap-4">
+                        <div class="flex items-center"><span class="w-3 h-3 rounded-full bg-gray-500 mr-1 shadow-sm"></span> Retail Inter ($2,500)</div>
+                        <div class="flex items-center"><span class="w-3 h-3 rounded-full bg-yellow-400 mr-1 shadow-sm"></span> Retail Corner ($2,800)</div>
+                        <div class="flex items-center"><span class="w-3 h-3 rounded-full bg-orange-200 mr-1 shadow-sm"></span> Retail Bare ($1,800)</div>
+                        <div class="flex items-center"><span class="w-3 h-3 rounded-full bg-green-400 mr-1 shadow-sm"></span> F&B Inter ($3,200)</div>
+                        <div class="flex items-center"><span class="w-3 h-3 rounded-full bg-green-800 mr-1 shadow-sm"></span> F&B Corner ($3,500)</div>
+                    </div>
+                </template>
+                <template x-if="currentZone === 'outdoor'">
+                    <div class="flex flex-wrap justify-center gap-4">
+                        <div class="flex items-center"><span class="w-3 h-3 rounded-full bg-fuchsia-500 mr-1 shadow-sm"></span> F&B Outdoor Inter ($3,300)</div>
+                        <div class="flex items-center"><span class="w-3 h-3 rounded-full bg-cyan-400 mr-1 shadow-sm"></span> F&B Outdoor Corner ($3,600)</div>
+                    </div>
+                </template>
+                <div class="flex items-center ml-4 border-l border-gray-300 pl-4"><span class="w-3 h-3 rounded-full bg-pink-300 mr-1 shadow-sm border border-red-400"></span> Sold/Booked</div>
+            </div>
+        </div>
+
+        <div class="neu-panel mx-2 relative overflow-hidden bg-white mb-4 h-[600px]" style="touch-action: pan-y;">
+            <div x-show="loading" class="absolute top-2 right-2 z-30 bg-white/80 px-3 py-1 rounded-full text-xs font-bold text-pink-500 shadow flex items-center gap-2"><i class="fas fa-circle-notch fa-spin"></i> Syncing...</div>
+            <div class="absolute top-4 left-4 z-20 pointer-events-none"><span class="neu-pressed px-3 py-1 text-xs font-bold text-pink-500 uppercase tracking-wider" x-text="t(currentZone)"></span></div>
+            <div class="absolute top-4 right-4 z-20 flex flex-col gap-3">
+                <button @click="zoomIn()" class="neu-circle"><i class="fas fa-plus"></i></button>
+                <button @click="zoomOut()" class="neu-circle"><i class="fas fa-minus"></i></button>
+                <button @click="resetZoom()" class="neu-circle"><i class="fas fa-compress"></i></button>
+            </div>
+
+            <div x-ref="floorplanContainer" 
+                 @mousedown="startDrag" @touchstart="handleTouchStart" 
+                 @touchmove="handleTouchMove" @touchend="handleTouchEnd"
+                 class="w-full h-full origin-top-left cursor-move" 
+                 style="transform-origin: 0 0;">
+
+                <svg x-show="currentZone === 'indoor'" id="indoor-svg" viewBox="0 0 587.18 779.99" xmlns="http://www.w3.org/2000/svg">
+                    <image x="0" y="0" width="587.18" height="779.99" href="https://i.imgur.com/djukmE2.jpeg" opacity="0.2" style="mix-blend-mode: multiply;"/>
+                    <g id="Layer_314"><rect class="cls-1" x="121.25" y="80.37" width="310.16" height="451.98"/><rect class="cls-1" x="68.95" y="422.28" width="467" height="110.06"/><rect class="cls-1" x="417.65" y="74.21" width="91.49" height="98.37"/><rect class="cls-1" x="360.11" y="37.62" width="166.23" height="36.59"/><rect class="cls-1" x="417.65" y="172.58" width="54.09" height="244.2"/><rect class="cls-1" x="78.26" y="42.8" width="163.78" height="129.77"/></g>
+                    
+                    <g id="A09" class="booth"><rect class="cls-3" x="92.22" y="511.28" width="16.47" height="16.47"/><text class="cls-2" transform="translate(95.54 521.02)"><tspan x="0" y="0">A09</tspan></text></g>
+                     <g id="A10" class="booth"><rect class="cls-3" x="92.22" y="494.29" width="16.47" height="16.47"/><text class="cls-2" transform="translate(95.54 504.02)"><tspan x="0" y="0">A10</tspan></text></g>
+                    <g id="A21" class="booth"><rect class="cls-3" x="92.22" y="462.01" width="16.47" height="16.47"/><text class="cls-2" transform="translate(95.54 471.75)"><tspan x="0" y="0">A21</tspan></text></g>
+                    <g id="A22" class="booth"><rect class="cls-3" x="92.22" y="445.01" width="16.47" height="16.47"/><text class="cls-2" transform="translate(95.54 454.75)"><tspan x="0" y="0">A22</tspan></text></g>
+                    <g id="A23" class="booth"><rect class="cls-3" x="92.22" y="428.01" width="16.47" height="16.47"/><text class="cls-2" transform="translate(95.54 437.75)"><tspan x="0" y="0">A23</tspan></text></g>
+                    <g id="B1" class="booth"><rect class="cls-3" x="125.06" y="511.28" width="16.47" height="16.47"/><text class="cls-2" transform="translate(130.13 521.02)"><tspan x="0" y="0">B1</tspan></text></g>
+                    <g id="B2" class="booth"><rect class="cls-3" x="125.06" y="494.29" width="16.47" height="16.47"/><text class="cls-2" transform="translate(130.13 504.02)"><tspan x="0" y="0">B2</tspan></text></g>
+                    <g id="B3" class="booth"><rect class="cls-3" x="141.68" y="511.28" width="16.47" height="16.47"/><text class="cls-2" transform="translate(146.74 521.02)"><tspan x="0" y="0">B3</tspan></text></g>
+                    <g id="B4" class="booth"><rect class="cls-3" x="141.68" y="494.29" width="16.47" height="16.47"/><text class="cls-2" transform="translate(146.74 504.02)"><tspan x="0" y="0">B4</tspan></text></g>
+                    <g id="B5" class="booth"><rect class="cls-3" x="179.82" y="511.82" width="16.47" height="16.47"/><text class="cls-2" transform="translate(184.89 521.55)"><tspan x="0" y="0">B5</tspan></text></g>
+                    <g id="B6" class="booth"><rect class="cls-3" x="179.82" y="494.82" width="16.47" height="16.47"/><text class="cls-2" transform="translate(184.89 504.55)"><tspan x="0" y="0">B6</tspan></text></g>
+                    <g id="B7" class="booth"><rect class="cls-3" x="196.29" y="511.82" width="16.47" height="16.47"/><text class="cls-2" transform="translate(201.36 521.55)"><tspan x="0" y="0">B7</tspan></text></g>
+                    <g id="B8" class="booth"><rect class="cls-3" x="196.29" y="494.82" width="16.47" height="16.47"/><text class="cls-2" transform="translate(201.36 504.55)"><tspan x="0" y="0">B8</tspan></text></g>
+                    <g id="B9" class="booth"><rect class="cls-3" x="125.06" y="461.65" width="16.47" height="16.47"/><text class="cls-2" transform="translate(130.13 471.38)"><tspan x="0" y="0">B9</tspan></text></g>
+                    <g id="B10" class="booth"><rect class="cls-3" x="125.06" y="444.65" width="16.47" height="16.47"/><text class="cls-2" transform="translate(128.59 454.39)"><tspan x="0" y="0">B10</tspan></text></g>
+                    <g id="B11" class="booth"><rect class="cls-3" x="125.06" y="427.65" width="16.47" height="16.47"/><text class="cls-2" transform="translate(128.59 437.39)"><tspan x="0" y="0">B11</tspan></text></g>
+                    <g id="B12" class="booth"><rect class="cls-3" x="141.53" y="461.65" width="16.47" height="16.47"/><text class="cls-2" transform="translate(145.06 471.38)"><tspan x="0" y="0">B12</tspan></text></g>
+                    <g id="B13" class="booth"><rect class="cls-3" x="141.53" y="444.65" width="16.47" height="16.47"/><text class="cls-2" transform="translate(145.06 454.39)"><tspan x="0" y="0">B13</tspan></text></g>
+                    <g id="B14" class="booth"><rect class="cls-3" x="141.53" y="427.65" width="16.47" height="16.47"/><text class="cls-2" transform="translate(145.06 437.39)"><tspan x="0" y="0">B14</tspan></text></g>
+                    <g id="B15" class="booth"><rect class="cls-3" x="179.82" y="462.27" width="16.47" height="16.47"/><text class="cls-2" transform="translate(183.35 472.01)"><tspan x="0" y="0">B15</tspan></text></g>
+                    <g id="B16" class="booth"><rect class="cls-3" x="179.82" y="445.27" width="16.47" height="16.47"/><text class="cls-2" transform="translate(183.35 455.01)"><tspan x="0" y="0">B16</tspan></text></g>
+                    <g id="B17" class="booth"><rect class="cls-3" x="179.82" y="428.28" width="16.47" height="16.47"/><text class="cls-2" transform="translate(183.35 438.01)"><tspan x="0" y="0">B17</tspan></text></g>
+                    <g id="B18" class="booth"><rect class="cls-3" x="196.29" y="462.27" width="16.47" height="16.47"/><text class="cls-2" transform="translate(199.82 472.01)"><tspan x="0" y="0">B18</tspan></text></g>
+                    <g id="B19" class="booth"><rect class="cls-3" x="196.29" y="445.27" width="16.47" height="16.47"/><text class="cls-2" transform="translate(199.82 455.01)"><tspan x="0" y="0">B19</tspan></text></g>
+                    <g id="B20" class="booth"><rect class="cls-3" x="196.29" y="428.28" width="16.47" height="16.47"/><text class="cls-2" transform="translate(199.82 438.01)"><tspan x="0" y="0">B20</tspan></text></g>
+                    <g id="B21" class="booth"><rect class="cls-3" x="125.06" y="396.52" width="16.47" height="16.47"/><text class="cls-2" transform="translate(128.59 406.26)"><tspan x="0" y="0">B21</tspan></text></g>
+                    <g id="B22" class="booth"><rect class="cls-3" x="125.06" y="379.53" width="16.47" height="16.47"/><text class="cls-2" transform="translate(128.59 389.26)"><tspan x="0" y="0">B22</tspan></text></g>
+                    <g id="B23" class="booth"><rect class="cls-3" x="125.06" y="362.53" width="16.47" height="16.47"/><text class="cls-2" transform="translate(128.59 372.26)"><tspan x="0" y="0">B23</tspan></text></g>
+                    <g id="B24" class="booth"><rect class="cls-3" x="141.53" y="396.52" width="16.47" height="16.47"/><text class="cls-2" transform="translate(145.06 406.26)"><tspan x="0" y="0">B24</tspan></text></g>
+                    <g id="B25" class="booth"><rect class="cls-3" x="141.53" y="379.53" width="16.47" height="16.47"/><text class="cls-2" transform="translate(145.06 389.26)"><tspan x="0" y="0">B25</tspan></text></g>
+                    <g id="B26" class="booth"><rect class="cls-3" x="141.53" y="362.53" width="16.47" height="16.47"/><text class="cls-2" transform="translate(145.06 372.26)"><tspan x="0" y="0">B26</tspan></text></g>
+                    <g id="B27" class="booth"><rect class="cls-3" x="179.82" y="396.79" width="16.47" height="16.47"/><text class="cls-2" transform="translate(183.35 406.53)"><tspan x="0" y="0">B27</tspan></text></g>
+                    <g id="B28" class="booth"><rect class="cls-3" x="179.82" y="379.79" width="16.47" height="16.47"/><text class="cls-2" transform="translate(183.35 389.53)"><tspan x="0" y="0">B28</tspan></text></g>
+                    <g id="B29" class="booth"><rect class="cls-3" x="179.82" y="362.79" width="16.47" height="16.47"/><text class="cls-2" transform="translate(183.35 372.53)"><tspan x="0" y="0">B29</tspan></text></g>
+                    <g id="B30" class="booth"><rect class="cls-3" x="196.29" y="396.79" width="16.47" height="16.47"/><text class="cls-2" transform="translate(199.82 406.53)"><tspan x="0" y="0">B30</tspan></text></g>
+                    <g id="B31" class="booth"><rect class="cls-3" x="196.29" y="379.79" width="16.47" height="16.47"/><text class="cls-2" transform="translate(199.82 389.53)"><tspan x="0" y="0">B31</tspan></text></g>
+                    <g id="B32" class="booth"><rect class="cls-3" x="196.29" y="362.79" width="16.47" height="16.47"/><text class="cls-2" transform="translate(199.82 372.53)"><tspan x="0" y="0">B32</tspan></text></g>
+                    <g id="B33" class="booth"><rect class="cls-3" x="125.06" y="331.53" width="16.47" height="16.47"/><text class="cls-2" transform="translate(128.59 341.27)"><tspan x="0" y="0">B33</tspan></text></g>
+                    <g id="B34" class="booth"><rect class="cls-3" x="125.06" y="314.53" width="16.47" height="16.47"/><text class="cls-2" transform="translate(128.59 324.27)"><tspan x="0" y="0">B34</tspan></text></g>
+                    <g id="B35" class="booth"><rect class="cls-3" x="125.06" y="297.54" width="16.47" height="16.47"/><text class="cls-2" transform="translate(128.59 307.27)"><tspan x="0" y="0">B35</tspan></text></g>
+                    <g id="B36" class="booth"><rect class="cls-3" x="125.06" y="280.54" width="16.47" height="16.47"/><text class="cls-2" transform="translate(128.59 290.27)"><tspan x="0" y="0">B36</tspan></text></g>
+                    <g id="B37" class="booth"><rect class="cls-3" x="125.06" y="263.54" width="16.47" height="16.47"/><text class="cls-2" transform="translate(128.59 273.28)"><tspan x="0" y="0">B37</tspan></text></g>
+                    <g id="B38" class="booth"><rect class="cls-3" x="141.53" y="314.53" width="16.47" height="16.47"/><text class="cls-2" transform="translate(145.06 324.27)"><tspan x="0" y="0">B38</tspan></text></g>
+                    <g id="B39" class="booth"><rect class="cls-3" x="141.53" y="331.53" width="16.47" height="16.47"/><text class="cls-2" transform="translate(145.06 341.27)"><tspan x="0" y="0">B39</tspan></text></g>
+                    <g id="B40" class="booth"><rect class="cls-3" x="141.53" y="297.54" width="16.47" height="16.47"/><text class="cls-2" transform="translate(145.06 307.27)"><tspan x="0" y="0">B40</tspan></text></g>
+                    <g id="B41" class="booth"><rect class="cls-3" x="141.53" y="280.54" width="16.47" height="16.47"/><text class="cls-2" transform="translate(145.06 290.27)"><tspan x="0" y="0">B41</tspan></text></g>
+                    <g id="B42" class="booth"><rect class="cls-3" x="141.53" y="263.54" width="16.47" height="16.47"/><text class="cls-2" transform="translate(145.06 273.28)"><tspan x="0" y="0">B42</tspan></text></g>
+                    <g id="B43" class="booth"><rect class="cls-3" x="179.82" y="330.81" width="16.47" height="16.47"/><text class="cls-2" transform="translate(183.35 340.55)"><tspan x="0" y="0">B43</tspan></text></g>
+                    <g id="B44" class="booth"><rect class="cls-3" x="179.82" y="313.81" width="16.47" height="16.47"/><text class="cls-2" transform="translate(183.35 323.55)"><tspan x="0" y="0">B44</tspan></text></g>
+                    <g id="B45" class="booth"><rect class="cls-3" x="196.29" y="330.81" width="16.47" height="16.47"/><text class="cls-2" transform="translate(199.82 340.55)"><tspan x="0" y="0">B45</tspan></text></g>
+                    <g id="B46" class="booth"><rect class="cls-3" x="196.29" y="313.81" width="16.47" height="16.47"/><text class="cls-2" transform="translate(199.82 323.55)"><tspan x="0" y="0">B46</tspan></text></g>
+                    <g id="B47" class="booth"><rect class="cls-3" x="179.82" y="280.54" width="16.47" height="16.47"/><text class="cls-2" transform="translate(183.35 290.27)"><tspan x="0" y="0">B47</tspan></text></g>
+                    <g id="B48" class="booth"><rect class="cls-3" x="179.82" y="263.54" width="16.47" height="16.47"/><text class="cls-2" transform="translate(183.35 273.28)"><tspan x="0" y="0">B48</tspan></text></g>
+                    <g id="B49" class="booth"><rect class="cls-3" x="196.29" y="280.54" width="16.47" height="16.47"/><text class="cls-2" transform="translate(199.82 290.27)"><tspan x="0" y="0">B49</tspan></text></g>
+                    <g id="B50" class="booth"><rect class="cls-3" x="196.29" y="263.54" width="16.47" height="16.47"/><text class="cls-2" transform="translate(199.82 273.28)"><tspan x="0" y="0">B50</tspan></text></g>
+                    <g id="C2" class="booth"><rect class="cls-3" x="229.12" y="493.92" width="16.47" height="16.47"/><text class="cls-2" transform="translate(234.08 503.66)"><tspan x="0" y="0">C2</tspan></text></g>
+                    <g id="C4" class="booth"><rect class="cls-3" x="245.59" y="493.92" width="16.47" height="16.47"/><text class="cls-2" transform="translate(250.54 503.66)"><tspan x="0" y="0">C4</tspan></text></g>
+                    <g id="C6" class="booth"><rect class="cls-3" x="277.94" y="494.55" width="16.47" height="16.47"/><text class="cls-2" transform="translate(282.89 504.29)"><tspan x="0" y="0">C6</tspan></text></g>
+                    <g id="C8" class="booth"><rect class="cls-3" x="294.41" y="494.55" width="16.47" height="16.47"/><text class="cls-2" transform="translate(299.36 504.29)"><tspan x="0" y="0">C8</tspan></text></g>
+                    <g id="C9" class="booth"><rect class="cls-3" x="229.12" y="462.54" width="16.47" height="16.47"/><text class="cls-2" transform="translate(234.08 472.28)"><tspan x="0" y="0">C9</tspan></text></g>
+                    <g id="C10" class="booth"><rect class="cls-3" x="229.12" y="445.54" width="16.47" height="16.47"/><text class="cls-2" transform="translate(232.54 455.28)"><tspan x="0" y="0">C10</tspan></text></g>
+                    <g id="C11" class="booth"><rect class="cls-3" x="229.12" y="428.54" width="16.47" height="16.47"/><text class="cls-2" transform="translate(232.54 438.28)"><tspan x="0" y="0">C11</tspan></text></g>
+                    <g id="C12" class="booth"><rect class="cls-3" x="245.59" y="462.54" width="16.47" height="16.47"/><text class="cls-2" transform="translate(249 472.28)"><tspan x="0" y="0">C12</tspan></text></g>
+                    <g id="C13" class="booth"><rect class="cls-3" x="245.59" y="445.54" width="16.47" height="16.47"/><text class="cls-2" transform="translate(249 455.28)"><tspan x="0" y="0">C13</tspan></text></g>
+                    <g id="C14" class="booth"><rect class="cls-3" x="245.59" y="428.54" width="16.47" height="16.47"/><text class="cls-2" transform="translate(249 438.28)"><tspan x="0" y="0">C14</tspan></text></g>
+                    <g id="C15" class="booth"><rect class="cls-3" x="277.94" y="461.65" width="16.47" height="16.47"/><text class="cls-2" transform="translate(281.36 471.38)"><tspan x="0" y="0">C15</tspan></text></g>
+                    <g id="C16" class="booth"><rect class="cls-3" x="277.94" y="444.65" width="16.47" height="16.47"/><text class="cls-2" transform="translate(281.36 454.39)"><tspan x="0" y="0">C16</tspan></text></g>
+                    <g id="C17" class="booth"><rect class="cls-3" x="277.94" y="427.65" width="16.47" height="16.47"/><text class="cls-2" transform="translate(281.36 437.39)"><tspan x="0" y="0">C17</tspan></text></g>
+                    <g id="C18" class="booth"><rect class="cls-3" x="294.41" y="461.65" width="16.47" height="16.47"/><text class="cls-2" transform="translate(297.82 471.38)"><tspan x="0" y="0">C18</tspan></text></g>
+                    <g id="C19" class="booth"><rect class="cls-3" x="294.41" y="444.65" width="16.47" height="16.47"/><text class="cls-2" transform="translate(297.82 454.39)"><tspan x="0" y="0">C19</tspan></text></g>
+                    <g id="C20" class="booth"><rect class="cls-3" x="294.41" y="427.65" width="16.47" height="16.47"/><text class="cls-2" transform="translate(297.82 437.39)"><tspan x="0" y="0">C20</tspan></text></g>
+                    <g id="C21" class="booth"><rect class="cls-3" x="229.12" y="396.43" width="16.47" height="16.47"/><text class="cls-2" transform="translate(232.54 406.17)"><tspan x="0" y="0">C21</tspan></text></g>
+                    <g id="C22" class="booth"><rect class="cls-3" x="229.12" y="379.43" width="16.47" height="16.47"/><text class="cls-2" transform="translate(232.54 389.17)"><tspan x="0" y="0">C22</tspan></text></g>
+                    <g id="C23" class="booth"><rect class="cls-3" x="229.12" y="362.43" width="16.47" height="16.47"/><text class="cls-2" transform="translate(232.54 372.17)"><tspan x="0" y="0">C23</tspan></text></g>
+                    <g id="C24" class="booth"><rect class="cls-3" x="245.59" y="396.43" width="16.47" height="16.47"/><text class="cls-2" transform="translate(249 406.17)"><tspan x="0" y="0">C24</tspan></text></g>
+                    <g id="C25" class="booth"><rect class="cls-3" x="245.59" y="379.43" width="16.47" height="16.47"/><text class="cls-2" transform="translate(249 389.17)"><tspan x="0" y="0">C25</tspan></text></g>
+                    <g id="C26" class="booth"><rect class="cls-3" x="245.59" y="362.43" width="16.47" height="16.47"/><text class="cls-2" transform="translate(249 372.17)"><tspan x="0" y="0">C26</tspan></text></g>
+                    <g id="C27" class="booth"><rect class="cls-3" x="277.94" y="396.07" width="16.47" height="16.47"/><text class="cls-2" transform="translate(281.36 405.81)"><tspan x="0" y="0">C27</tspan></text></g>
+                    <g id="C28" class="booth"><rect class="cls-3" x="277.94" y="379.07" width="16.47" height="16.47"/><text class="cls-2" transform="translate(281.36 388.81)"><tspan x="0" y="0">C28</tspan></text></g>
+                    <g id="C29" class="booth"><rect class="cls-3" x="277.94" y="362.07" width="16.47" height="16.47"/><text class="cls-2" transform="translate(281.36 371.81)"><tspan x="0" y="0">C29</tspan></text></g>
+                    <g id="C30" class="booth"><rect class="cls-3" x="294.41" y="396.07" width="16.47" height="16.47"/><text class="cls-2" transform="translate(297.82 405.81)"><tspan x="0" y="0">C30</tspan></text></g>
+                    <g id="C31" class="booth"><rect class="cls-3" x="294.41" y="379.07" width="16.47" height="16.47"/><text class="cls-2" transform="translate(297.82 388.81)"><tspan x="0" y="0">C31</tspan></text></g>
+                    <g id="C32" class="booth"><rect class="cls-3" x="294.41" y="362.07" width="16.47" height="16.47"/><text class="cls-2" transform="translate(297.82 371.81)"><tspan x="0" y="0">C32</tspan></text></g>
+                    <g id="C33" class="booth"><rect class="cls-3" x="229.12" y="330.09" width="16.47" height="16.47"/><text class="cls-2" transform="translate(232.54 339.83)"><tspan x="0" y="0">C33</tspan></text></g>
+                    <g id="C34" class="booth"><rect class="cls-3" x="229.12" y="313.09" width="16.47" height="16.47"/><text class="cls-2" transform="translate(232.54 322.83)"><tspan x="0" y="0">C34</tspan></text></g>
+                    <g id="C35" class="booth"><rect class="cls-3" x="245.59" y="330.09" width="16.47" height="16.47"/><text class="cls-2" transform="translate(249 339.83)"><tspan x="0" y="0">C35</tspan></text></g>
+                    <g id="C36" class="booth"><rect class="cls-3" x="245.59" y="313.09" width="16.47" height="16.47"/><text class="cls-2" transform="translate(249 322.83)"><tspan x="0" y="0">C36</tspan></text></g>
+                    <g id="C37" class="booth"><rect class="cls-3" x="277.94" y="330.09" width="16.47" height="16.47"/><text class="cls-2" transform="translate(281.36 339.83)"><tspan x="0" y="0">C37</tspan></text></g>
+                    <g id="C38" class="booth"><rect class="cls-3" x="277.94" y="313.09" width="16.47" height="16.47"/><text class="cls-2" transform="translate(281.36 322.83)"><tspan x="0" y="0">C38</tspan></text></g>
+                    <g id="C39" class="booth"><rect class="cls-3" x="294.41" y="330.09" width="16.47" height="16.47"/><text class="cls-2" transform="translate(297.82 339.83)"><tspan x="0" y="0">C39</tspan></text></g>
+                    <g id="C40" class="booth"><rect class="cls-3" x="294.41" y="313.09" width="16.47" height="16.47"/><text class="cls-2" transform="translate(297.82 322.83)"><tspan x="0" y="0">C40</tspan></text></g>
+                    <g id="C41" class="booth"><rect class="cls-3" x="229.12" y="280.75" width="16.47" height="16.47"/><text class="cls-2" transform="translate(232.54 290.49)"><tspan x="0" y="0">C41</tspan></text></g>
+                    <g id="C42" class="booth"><rect class="cls-3" x="229.12" y="263.75" width="16.47" height="16.47"/><text class="cls-2" transform="translate(232.54 273.49)"><tspan x="0" y="0">C42</tspan></text></g>
+                    <g id="C43" class="booth"><rect class="cls-3" x="245.59" y="280.75" width="16.47" height="16.47"/><text class="cls-2" transform="translate(249 290.49)"><tspan x="0" y="0">C43</tspan></text></g>
+                    <g id="C44" class="booth"><rect class="cls-3" x="245.59" y="263.75" width="16.47" height="16.47"/><text class="cls-2" transform="translate(249 273.49)"><tspan x="0" y="0">C44</tspan></text></g>
+                    <g id="D1" class="booth"><rect class="cls-3" x="277.94" y="280.98" width="16.47" height="16.47"/><text class="cls-2" transform="translate(282.64 290.72)"><tspan x="0" y="0">D1</tspan></text></g>
+                    <g id="D2" class="booth"><rect class="cls-3" x="277.94" y="263.98" width="16.47" height="16.47"/><text class="cls-2" transform="translate(282.64 273.72)"><tspan x="0" y="0">D2</tspan></text></g>
+                    <g id="D3" class="booth"><rect class="cls-3" x="294.41" y="280.98" width="16.47" height="16.47"/><text class="cls-2" transform="translate(299.1 290.72)"><tspan x="0" y="0">D3</tspan></text></g>
+                    <g id="D4" class="booth"><rect class="cls-3" x="294.41" y="263.98" width="16.47" height="16.47"/><text class="cls-2" transform="translate(299.1 273.72)"><tspan x="0" y="0">D4</tspan></text></g>
+                    <g id="G2" class="booth"><rect class="cls-3" x="330.52" y="494.92" width="16.47" height="16.47"/><text class="cls-2" transform="translate(335.28 504.66)"><tspan x="0" y="0">G2</tspan></text></g>
+                    <g id="G4" class="booth"><rect class="cls-3" x="346.99" y="494.92" width="16.47" height="16.47"/><text class="cls-2" transform="translate(351.75 504.66)"><tspan x="0" y="0">G4</tspan></text></g>
+                    <g id="G5" class="booth"><rect class="cls-3" x="330.52" y="462.14" width="16.47" height="16.47"/><text class="cls-2" transform="translate(335.28 471.88)"><tspan x="0" y="0">G5</tspan></text></g>
+                    <g id="G6" class="booth"><rect class="cls-3" x="330.52" y="445.14" width="16.47" height="16.47"/><text class="cls-2" transform="translate(335.28 454.88)"><tspan x="0" y="0">G6</tspan></text></g>
+                    <g id="G7" class="booth"><rect class="cls-3" x="330.52" y="428.14" width="16.47" height="16.47"/><text class="cls-2" transform="translate(335.28 437.88)"><tspan x="0" y="0">G7</tspan></text></g>
+                    <g id="G8" class="booth"><rect class="cls-3" x="346.99" y="462.41" width="16.47" height="16.47"/><text class="cls-2" transform="translate(351.75 472.14)"><tspan x="0" y="0">G8</tspan></text></g>
+                    <g id="G9" class="booth"><rect class="cls-3" x="346.99" y="445.41" width="16.47" height="16.47"/><text class="cls-2" transform="translate(351.75 455.14)"><tspan x="0" y="0">G9</tspan></text></g>
+                    <g id="G10" class="booth"><rect class="cls-3" x="346.99" y="428.41" width="16.47" height="16.47"/><text class="cls-2" transform="translate(350.21 438.15)"><tspan x="0" y="0">G10</tspan></text></g>
+                    <g id="G11" class="booth"><rect class="cls-3" x="330.52" y="396.69" width="16.47" height="16.47"/><text class="cls-2" transform="translate(333.74 406.43)"><tspan x="0" y="0">G11</tspan></text></g>
+                    <g id="G12" class="booth"><rect class="cls-3" x="330.52" y="379.69" width="16.47" height="16.47"/><text class="cls-2" transform="translate(333.74 389.43)"><tspan x="0" y="0">G12</tspan></text></g>
+                    <g id="G13" class="booth"><rect class="cls-3" x="330.52" y="362.7" width="16.47" height="16.47"/><text class="cls-2" transform="translate(333.74 372.43)"><tspan x="0" y="0">G13</tspan></text></g>
+                    <g id="G14" class="booth"><rect class="cls-3" x="346.99" y="396.69" width="16.47" height="16.47"/><text class="cls-2" transform="translate(350.21 406.43)"><tspan x="0" y="0">G14</tspan></text></g>
+                    <g id="G15" class="booth"><rect class="cls-3" x="346.99" y="379.69" width="16.47" height="16.47"/><text class="cls-2" transform="translate(350.21 389.43)"><tspan x="0" y="0">G15</tspan></text></g>
+                    <g id="G16" class="booth"><rect class="cls-3" x="346.99" y="362.7" width="16.47" height="16.47"/><text class="cls-2" transform="translate(350.21 372.43)"><tspan x="0" y="0">G16</tspan></text></g>
+                    <g id="G17" class="booth"><rect class="cls-3" x="330.52" y="330.09" width="16.47" height="16.47"/><text class="cls-2" transform="translate(333.74 339.83)"><tspan x="0" y="0">G17</tspan></text></g>
+                    <g id="G18" class="booth"><rect class="cls-3" x="330.52" y="313.09" width="16.47" height="16.47"/><text class="cls-2" transform="translate(333.74 322.83)"><tspan x="0" y="0">G18</tspan></text></g>
+                    <g id="G19" class="booth"><rect class="cls-3" x="346.99" y="330.09" width="16.47" height="16.47"/><text class="cls-2" transform="translate(350.21 339.83)"><tspan x="0" y="0">G19</tspan></text></g>
+                    <g id="G20" class="booth"><rect class="cls-3" x="346.99" y="313.09" width="16.47" height="16.47"/><text class="cls-2" transform="translate(350.21 322.83)"><tspan x="0" y="0">G20</tspan></text></g>
+                    <g id="G21" class="booth"><rect class="cls-3" x="330.52" y="281.51" width="16.47" height="16.47"/><text class="cls-2" transform="translate(333.74 291.25)"><tspan x="0" y="0">G21</tspan></text></g>
+                    <g id="G22" class="booth"><rect class="cls-3" x="330.52" y="264.51" width="16.47" height="16.47"/><text class="cls-2" transform="translate(333.74 274.25)"><tspan x="0" y="0">G22</tspan></text></g>
+                    <g id="G23" class="booth"><rect class="cls-3" x="346.99" y="281.51" width="16.47" height="16.47"/><text class="cls-2" transform="translate(350.21 291.25)"><tspan x="0" y="0">G23</tspan></text></g>
+                    <g id="G24" class="booth"><rect class="cls-3" x="346.99" y="264.51" width="16.47" height="16.47"/><text class="cls-2" transform="translate(350.21 274.25)"><tspan x="0" y="0">G24</tspan></text></g>
+                    <g id="H1" class="booth"><rect class="cls-3" x="380.58" y="510.56" width="16.47" height="16.47"/><text class="cls-2" transform="translate(385.32 520.3)"><tspan x="0" y="0">H1</tspan></text></g>
+                    <g id="H2" class="booth"><rect class="cls-3" x="380.58" y="493.56" width="16.47" height="16.47"/><text class="cls-2" transform="translate(385.32 503.3)"><tspan x="0" y="0">H2</tspan></text></g>
+                    <g id="H3" class="booth"><rect class="cls-3" x="397.05" y="510.56" width="16.47" height="16.47"/><text class="cls-2" transform="translate(401.79 520.3)"><tspan x="0" y="0">H3</tspan></text></g>
+                    <g id="H4" class="booth"><rect class="cls-3" x="397.05" y="493.56" width="16.47" height="16.47"/><text class="cls-2" transform="translate(401.79 503.3)"><tspan x="0" y="0">H4</tspan></text></g>
+                    <g id="H5" class="booth"><rect class="cls-3" x="436.61" y="510.83" width="16.47" height="16.47"/><text class="cls-2" transform="translate(441.35 520.57)"><tspan x="0" y="0">H5</tspan></text></g>
+                    <g id="H6" class="booth"><rect class="cls-3" x="436.61" y="493.83" width="16.47" height="16.47"/><text class="cls-2" transform="translate(441.35 503.57)"><tspan x="0" y="0">H6</tspan></text></g>
+                    <g id="H7" class="booth"><rect class="cls-3" x="453.08" y="510.83" width="16.47" height="16.47"/><text class="cls-2" transform="translate(457.82 520.57)"><tspan x="0" y="0">H7</tspan></text></g>
+                    <g id="H8" class="booth"><rect class="cls-3" x="453.08" y="493.83" width="16.47" height="16.47"/><text class="cls-2" transform="translate(457.82 503.57)"><tspan x="0" y="0">H8</tspan></text></g>
+                    <g id="H9" class="booth"><rect class="cls-3" x="380.58" y="462.54" width="16.47" height="16.47"/><text class="cls-2" transform="translate(385.32 472.28)"><tspan x="0" y="0">H9</tspan></text></g>
+                    <g id="H10" class="booth"><rect class="cls-3" x="380.58" y="445.54" width="16.47" height="16.47"/><text class="cls-2" transform="translate(383.78 455.28)"><tspan x="0" y="0">H10</tspan></text></g>
+                    <g id="H11" class="booth"><rect class="cls-3" x="380.58" y="428.54" width="16.47" height="16.47"/><text class="cls-2" transform="translate(383.78 438.28)"><tspan x="0" y="0">H11</tspan></text></g>
+                    <g id="H12" class="booth"><rect class="cls-3" x="397.05" y="462.54" width="16.47" height="16.47"/><text class="cls-2" transform="translate(400.25 472.28)"><tspan x="0" y="0">H12</tspan></text></g>
+                    <g id="H13" class="booth"><rect class="cls-3" x="397.05" y="445.54" width="16.47" height="16.47"/><text class="cls-2" transform="translate(400.25 455.28)"><tspan x="0" y="0">H13</tspan></text></g>
+                    <g id="H14" class="booth"><rect class="cls-3" x="397.05" y="428.54" width="16.47" height="16.47"/><text class="cls-2" transform="translate(400.25 438.28)"><tspan x="0" y="0">H14</tspan></text></g>
+                    <g id="H15" class="booth"><rect class="cls-3" x="436.61" y="461.65" width="16.47" height="16.47"/><text class="cls-2" transform="translate(439.81 471.38)"><tspan x="0" y="0">H15</tspan></text></g>
+                    <g id="H16" class="booth"><rect class="cls-3" x="436.61" y="444.65" width="16.47" height="16.47"/><text class="cls-2" transform="translate(439.81 454.39)"><tspan x="0" y="0">H16</tspan></text></g>
+                    <g id="H17" class="booth"><rect class="cls-3" x="436.61" y="427.65" width="16.47" height="16.47"/><text class="cls-2" transform="translate(439.81 437.39)"><tspan x="0" y="0">H17</tspan></text></g>
+                    <g id="H18" class="booth"><rect class="cls-3" x="453.08" y="461.65" width="16.47" height="16.47"/><text class="cls-2" transform="translate(456.28 471.38)"><tspan x="0" y="0">H18</tspan></text></g>
+                    <g id="H19" class="booth"><rect class="cls-3" x="453.08" y="444.65" width="16.47" height="16.47"/><text class="cls-2" transform="translate(456.28 454.39)"><tspan x="0" y="0">H19</tspan></text></g>
+                    <g id="H20" class="booth"><rect class="cls-3" x="453.08" y="427.65" width="16.47" height="16.47"/><text class="cls-2" transform="translate(456.28 437.39)"><tspan x="0" y="0">H20</tspan></text></g>
+                    <g id="H21" class="booth"><rect class="cls-3" x="380.58" y="396.07" width="16.47" height="16.47"/><text class="cls-2" transform="translate(383.78 405.81)"><tspan x="0" y="0">H21</tspan></text></g>
+                    <g id="H22" class="booth"><rect class="cls-3" x="380.58" y="379.07" width="16.47" height="16.47"/><text class="cls-2" transform="translate(383.78 388.81)"><tspan x="0" y="0">H22</tspan></text></g>
+                    <g id="H23" class="booth"><rect class="cls-3" x="380.58" y="362.07" width="16.47" height="16.47"/><text class="cls-2" transform="translate(383.78 371.81)"><tspan x="0" y="0">H23</tspan></text></g>
+                    <g id="H24" class="booth"><rect class="cls-3" x="397.05" y="396.07" width="16.47" height="16.47"/><text class="cls-2" transform="translate(400.25 405.81)"><tspan x="0" y="0">H24</tspan></text></g>
+                    <g id="H25" class="booth"><rect class="cls-3" x="397.05" y="379.07" width="16.47" height="16.47"/><text class="cls-2" transform="translate(400.25 388.81)"><tspan x="0" y="0">H25</tspan></text></g>
+                    <g id="H26" class="booth"><rect class="cls-3" x="397.05" y="362.07" width="16.47" height="16.47"/><text class="cls-2" transform="translate(400.25 371.81)"><tspan x="0" y="0">H26</tspan></text></g>
+                    <g id="H27" class="booth"><rect class="cls-3" x="436.61" y="396.07" width="16.47" height="16.47"/><text class="cls-2" transform="translate(439.81 405.81)"><tspan x="0" y="0">H27</tspan></text></g>
+                    <g id="H28" class="booth"><rect class="cls-3" x="436.61" y="379.07" width="16.47" height="16.47"/><text class="cls-2" transform="translate(439.81 388.81)"><tspan x="0" y="0">H28</tspan></text></g>
+                    <g id="H29" class="booth"><rect class="cls-3" x="436.61" y="362.07" width="16.47" height="16.47"/><text class="cls-2" transform="translate(439.81 371.81)"><tspan x="0" y="0">H29</tspan></text></g>
+                    <g id="H30" class="booth"><rect class="cls-3" x="453.08" y="396.07" width="16.47" height="16.47"/><text class="cls-2" transform="translate(456.28 405.81)"><tspan x="0" y="0">H30</tspan></text></g>
+                    <g id="H31" class="booth"><rect class="cls-3" x="453.08" y="379.07" width="16.47" height="16.47"/><text class="cls-2" transform="translate(456.28 388.81)"><tspan x="0" y="0">H31</tspan></text></g>
+                    <g id="H32" class="booth"><rect class="cls-3" x="453.08" y="362.07" width="16.47" height="16.47"/><text class="cls-2" transform="translate(456.28 371.81)"><tspan x="0" y="0">H32</tspan></text></g>
+                    <g id="H33" class="booth"><rect class="cls-3" x="380.58" y="330.09" width="16.47" height="16.47"/><text class="cls-2" transform="translate(383.78 339.83)"><tspan x="0" y="0">H33</tspan></text></g>
+                    <g id="H34" class="booth"><rect class="cls-3" x="380.58" y="313.09" width="16.47" height="16.47"/><text class="cls-2" transform="translate(383.78 322.83)"><tspan x="0" y="0">H34</tspan></text></g>
+                    <g id="H35" class="booth"><rect class="cls-3" x="397.05" y="330.09" width="16.47" height="16.47"/><text class="cls-2" transform="translate(400.25 339.83)"><tspan x="0" y="0">H35</tspan></text></g>
+                    <g id="H36" class="booth"><rect class="cls-3" x="397.05" y="313.09" width="16.47" height="16.47"/><text class="cls-2" transform="translate(400.25 322.83)"><tspan x="0" y="0">H36</tspan></text></g>
+                    <g id="H37" class="booth"><rect class="cls-3" x="436.61" y="330.8" width="16.47" height="16.47"/><text class="cls-2" transform="translate(439.81 340.54)"><tspan x="0" y="0">H37</tspan></text></g>
+                    <g id="H38" class="booth"><rect class="cls-3" x="436.61" y="313.8" width="16.47" height="16.47"/><text class="cls-2" transform="translate(439.81 323.54)"><tspan x="0" y="0">H38</tspan></text></g>
+                    <g id="H39" class="booth"><rect class="cls-3" x="436.61" y="296.8" width="16.47" height="16.47"/><text class="cls-2" transform="translate(439.81 306.54)"><tspan x="0" y="0">H39</tspan></text></g>
+                    <g id="H40" class="booth"><rect class="cls-3" x="436.61" y="279.8" width="16.47" height="16.47"/><text class="cls-2" transform="translate(439.81 289.54)"><tspan x="0" y="0">H40</tspan></text></g>
+                    <g id="H41" class="booth"><rect class="cls-3" x="436.61" y="262.8" width="16.47" height="16.47"/><text class="cls-2" transform="translate(439.81 272.54)"><tspan x="0" y="0">H41</tspan></text></g>
+                    <g id="H42" class="booth"><rect class="cls-3" x="453.08" y="330.8" width="16.47" height="16.47"/><text class="cls-2" transform="translate(456.28 340.54)"><tspan x="0" y="0">H42</tspan></text></g>
+                    <g id="H43" class="booth"><rect class="cls-3" x="453.08" y="313.8" width="16.47" height="16.47"/><text class="cls-2" transform="translate(456.28 323.54)"><tspan x="0" y="0">H43</tspan></text></g>
+                    <g id="H44" class="booth"><rect class="cls-3" x="453.08" y="296.8" width="16.47" height="16.47"/><text class="cls-2" transform="translate(456.28 306.54)"><tspan x="0" y="0">H44</tspan></text></g>
+                    <g id="H45" class="booth"><rect class="cls-3" x="453.08" y="279.8" width="16.47" height="16.47"/><text class="cls-2" transform="translate(456.28 289.54)"><tspan x="0" y="0">H45</tspan></text></g>
+                    <g id="H46" class="booth"><rect class="cls-3" x="453.08" y="262.8" width="16.47" height="16.47"/><text class="cls-2" transform="translate(456.28 272.54)"><tspan x="0" y="0">H46</tspan></text></g>
+                    <g id="H47" class="booth"><rect class="cls-3" x="380.58" y="282.04" width="16.47" height="16.47"/><text class="cls-2" transform="translate(383.78 291.78)"><tspan x="0" y="0">H47</tspan></text></g>
+                    <g id="H48" class="booth"><rect class="cls-3" x="380.58" y="265.04" width="16.47" height="16.47"/><text class="cls-2" transform="translate(383.78 274.78)"><tspan x="0" y="0">H48</tspan></text></g>
+                    <g id="H49" class="booth"><rect class="cls-3" x="397.05" y="282.04" width="16.47" height="16.47"/><text class="cls-2" transform="translate(400.25 291.78)"><tspan x="0" y="0">H49</tspan></text></g>
+                    <g id="H50" class="booth"><rect class="cls-3" x="397.05" y="265.04" width="16.47" height="16.47"/><text class="cls-2" transform="translate(400.25 274.78)"><tspan x="0" y="0">H50</tspan></text></g>
+                    <g id="I2" class="booth"><rect class="cls-3" x="486.93" y="511.08" width="16.47" height="16.47"/><text class="cls-2" transform="translate(492.91 520.82)"><tspan x="0" y="0">I2</tspan></text></g>
+                    <g id="I3" class="booth"><rect class="cls-3" x="486.93" y="494.08" width="16.47" height="16.47"/><text class="cls-2" transform="translate(492.91 503.82)"><tspan x="0" y="0">I3</tspan></text></g>
+                    <g id="I11" class="booth"><rect class="cls-3" x="486.93" y="461.78" width="16.47" height="16.47"/><text class="cls-2" transform="translate(491.37 471.52)"><tspan x="0" y="0">I11</tspan></text></g>
+                    <g id="I12" class="booth"><rect class="cls-3" x="486.93" y="444.78" width="16.47" height="16.47"/><text class="cls-2" transform="translate(491.37 454.52)"><tspan x="0" y="0">I12</tspan></text></g>
+                    <g id="I13" class="booth"><rect class="cls-3" x="486.93" y="427.78" width="16.47" height="16.47"/><text class="cls-2" transform="translate(491.37 437.52)"><tspan x="0" y="0">I13</tspan></text></g>
+                    <g id="K1" class="booth"><rect class="cls-3" x="436.61" y="231.9" width="16.47" height="16.47"/><text class="cls-2" transform="translate(441.68 241.64)"><tspan x="0" y="0">K1</tspan></text></g>
+                    <g id="K2" class="booth"><rect class="cls-3" x="436.61" y="214.9" width="16.47" height="16.47"/><text class="cls-2" transform="translate(441.68 224.64)"><tspan x="0" y="0">K2</tspan></text></g>
+                    <g id="K3" class="booth"><rect class="cls-3" x="436.61" y="197.9" width="16.47" height="16.47"/><text class="cls-2" transform="translate(441.68 207.64)"><tspan x="0" y="0">K3</tspan></text></g>
+                    <g id="K4" class="booth"><rect class="cls-3" x="436.61" y="180.9" width="16.47" height="16.47"/><text class="cls-2" transform="translate(441.68 190.64)"><tspan x="0" y="0">K4</tspan></text></g>
+                    <g id="K5" class="booth"><rect class="cls-3" x="453.08" y="231.9" width="16.47" height="16.47"/><text class="cls-2" transform="translate(458.15 241.64)"><tspan x="0" y="0">K5</tspan></text></g>
+                    <g id="K6" class="booth"><rect class="cls-3" x="453.08" y="214.9" width="16.47" height="16.47"/><text class="cls-2" transform="translate(458.15 224.64)"><tspan x="0" y="0">K6</tspan></text></g>
+                    <g id="K7" class="booth"><rect class="cls-3" x="453.08" y="197.9" width="16.47" height="16.47"/><text class="cls-2" transform="translate(458.15 207.64)"><tspan x="0" y="0">K7</tspan></text></g>
+                    <g id="K8" class="booth"><rect class="cls-3" x="453.08" y="180.9" width="16.47" height="16.47"/><text class="cls-2" transform="translate(458.15 190.64)"><tspan x="0" y="0">K8</tspan></text></g>
+                    <g id="J1" class="booth"><rect class="cls-3" x="330.52" y="231.9" width="16.47" height="16.47"/><text class="cls-2" transform="translate(336.11 241.64)"><tspan x="0" y="0">J1</tspan></text></g>
+                    <g id="J2" class="booth"><rect class="cls-3" x="330.52" y="214.9" width="16.47" height="16.47"/><text class="cls-2" transform="translate(336.11 224.64)"><tspan x="0" y="0">J2</tspan></text></g>
+                    <g id="J3" class="booth"><rect class="cls-3" x="330.52" y="197.9" width="16.47" height="16.47"/><text class="cls-2" transform="translate(336.11 207.64)"><tspan x="0" y="0">J3</tspan></text></g>
+                    <g id="J4" class="booth"><rect class="cls-3" x="330.52" y="180.9" width="16.47" height="16.47"/><text class="cls-2" transform="translate(336.11 190.64)"><tspan x="0" y="0">J4</tspan></text></g>
+                    <g id="J5" class="booth"><rect class="cls-3" x="346.99" y="231.9" width="16.47" height="16.47"/><text class="cls-2" transform="translate(352.57 241.64)"><tspan x="0" y="0">J5</tspan></text></g>
+                    <g id="J6" class="booth"><rect class="cls-3" x="346.99" y="214.9" width="16.47" height="16.47"/><text class="cls-2" transform="translate(352.57 224.64)"><tspan x="0" y="0">J6</tspan></text></g>
+                    <g id="J7" class="booth"><rect class="cls-3" x="346.99" y="197.9" width="16.47" height="16.47"/><text class="cls-2" transform="translate(352.57 207.64)"><tspan x="0" y="0">J7</tspan></text></g>
+                    <g id="J8" class="booth"><rect class="cls-3" x="346.99" y="180.9" width="16.47" height="16.47"/><text class="cls-2" transform="translate(352.57 190.64)"><tspan x="0" y="0">J8</tspan></text></g>
+                    <g id="J9" class="booth"><rect class="cls-3" x="380.58" y="231.9" width="16.47" height="16.47"/><text class="cls-2" transform="translate(386.16 241.64)"><tspan x="0" y="0">J9</tspan></text></g>
+                    <g id="J10" class="booth"><rect class="cls-3" x="380.58" y="214.9" width="16.47" height="16.47"/><text class="cls-2" transform="translate(384.63 224.64)"><tspan x="0" y="0">J10</tspan></text></g>
+                    <g id="J11" class="booth"><rect class="cls-3" x="380.58" y="197.9" width="16.47" height="16.47"/><text class="cls-2" transform="translate(384.63 207.64)"><tspan x="0" y="0">J11</tspan></text></g>
+                    <g id="J12" class="booth"><rect class="cls-3" x="380.58" y="180.9" width="16.47" height="16.47"/><text class="cls-2" transform="translate(384.63 190.64)"><tspan x="0" y="0">J12</tspan></text></g>
+                    <g id="J13" class="booth"><rect class="cls-3" x="397.05" y="231.9" width="16.47" height="16.47"/><text class="cls-2" transform="translate(401.09 241.64)"><tspan x="0" y="0">J13</tspan></text></g>
+                    <g id="J14" class="booth"><rect class="cls-3" x="397.05" y="214.9" width="16.47" height="16.47"/><text class="cls-2" transform="translate(401.09 224.64)"><tspan x="0" y="0">J14</tspan></text></g>
+                    <g id="J15" class="booth"><rect class="cls-3" x="397.05" y="197.9" width="16.47" height="16.47"/><text class="cls-2" transform="translate(401.09 207.64)"><tspan x="0" y="0">J15</tspan></text></g>
+                    <g id="J16" class="booth"><rect class="cls-3" x="397.05" y="180.9" width="16.47" height="16.47"/><text class="cls-2" transform="translate(401.09 190.64)"><tspan x="0" y="0">J16</tspan></text></g>
+                    <g id="E13" class="booth"><rect class="cls-3" x="125.06" y="232.9" width="16.47" height="16.47"/><text class="cls-2" transform="translate(128.74 242.64)"><tspan x="0" y="0">E13</tspan></text></g>
+                    <g id="E14" class="booth"><rect class="cls-3" x="125.06" y="215.9" width="16.47" height="16.47"/><text class="cls-2" transform="translate(128.74 225.64)"><tspan x="0" y="0">E14</tspan></text></g>
+                    <g id="E15" class="booth"><rect class="cls-3" x="125.06" y="198.9" width="16.47" height="16.47"/><text class="cls-2" transform="translate(128.74 208.64)"><tspan x="0" y="0">E15</tspan></text></g>
+                    <g id="E16" class="booth"><rect class="cls-3" x="125.06" y="181.9" width="16.47" height="16.47"/><text class="cls-2" transform="translate(128.74 191.64)"><tspan x="0" y="0">E16</tspan></text></g>
+                    <g id="E17" class="booth"><rect class="cls-3" x="141.53" y="232.9" width="16.47" height="16.47"/><text class="cls-2" transform="translate(145.21 242.64)"><tspan x="0" y="0">E17</tspan></text></g>
+                    <g id="E18" class="booth"><rect class="cls-3" x="141.53" y="215.9" width="16.47" height="16.47"/><text class="cls-2" transform="translate(145.21 225.64)"><tspan x="0" y="0">E18</tspan></text></g>
+                    <g id="E19" class="booth"><rect class="cls-3" x="141.53" y="198.9" width="16.47" height="16.47"/><text class="cls-2" transform="translate(145.21 208.64)"><tspan x="0" y="0">E19</tspan></text></g>
+                    <g id="E20" class="booth"><rect class="cls-3" x="141.53" y="181.9" width="16.47" height="16.47"/><text class="cls-2" transform="translate(145.21 191.64)"><tspan x="0" y="0">E20</tspan></text></g>
+                    <g id="F1" class="booth"><rect class="cls-3" x="179.82" y="232.9" width="16.47" height="16.47"/><text class="cls-2" transform="translate(185.06 242.64)"><tspan x="0" y="0">F1</tspan></text></g>
+                    <g id="F2" class="booth"><rect class="cls-3" x="179.82" y="215.9" width="16.47" height="16.47"/><text class="cls-2" transform="translate(185.06 225.64)"><tspan x="0" y="0">F2</tspan></text></g>
+                    <g id="F3" class="booth"><rect class="cls-3" x="179.82" y="198.9" width="16.47" height="16.47"/><text class="cls-2" transform="translate(185.06 208.64)"><tspan x="0" y="0">F3</tspan></text></g>
+                    <g id="F4" class="booth"><rect class="cls-3" x="179.82" y="181.9" width="16.47" height="16.47"/><text class="cls-2" transform="translate(185.06 191.64)"><tspan x="0" y="0">F4</tspan></text></g>
+                    <g id="F5" class="booth"><rect class="cls-3" x="196.29" y="232.9" width="16.47" height="16.47"/><text class="cls-2" transform="translate(201.53 242.64)"><tspan x="0" y="0">F5</tspan></text></g>
+                    <g id="F6" class="booth"><rect class="cls-3" x="196.29" y="215.9" width="16.47" height="16.47"/><text class="cls-2" transform="translate(201.53 225.64)"><tspan x="0" y="0">F6</tspan></text></g>
+                    <g id="F7" class="booth"><rect class="cls-3" x="196.29" y="198.9" width="16.47" height="16.47"/><text class="cls-2" transform="translate(201.53 208.64)"><tspan x="0" y="0">F7</tspan></text></g>
+                    <g id="F8" class="booth"><rect class="cls-3" x="196.29" y="181.9" width="16.47" height="16.47"/><text class="cls-2" transform="translate(201.53 191.64)"><tspan x="0" y="0">F8</tspan></text></g>
+                    <g id="F9" class="booth"><rect class="cls-3" x="229.12" y="233.43" width="16.47" height="16.47"/><text class="cls-2" transform="translate(234.35 243.17)"><tspan x="0" y="0">F9</tspan></text></g>
+                    <g id="F10" class="booth"><rect class="cls-3" x="229.12" y="216.43" width="16.47" height="16.47"/><text class="cls-2" transform="translate(232.81 226.17)"><tspan x="0" y="0">F10</tspan></text></g>
+                    <g id="F11" class="booth"><rect class="cls-3" x="229.12" y="199.43" width="16.47" height="16.47"/><text class="cls-2" transform="translate(232.81 209.17)"><tspan x="0" y="0">F11</tspan></text></g>
+                    <g id="F12" class="booth"><rect class="cls-3" x="229.12" y="182.43" width="16.47" height="16.47"/><text class="cls-2" transform="translate(232.81 192.17)"><tspan x="0" y="0">F12</tspan></text></g>
+                    <g id="F13" class="booth"><rect class="cls-3" x="245.59" y="233.43" width="16.47" height="16.47"/><text class="cls-2" transform="translate(249.28 243.17)"><tspan x="0" y="0">F13</tspan></text></g>
+                    <g id="F14" class="booth"><rect class="cls-3" x="245.59" y="216.43" width="16.47" height="16.47"/><text class="cls-2" transform="translate(249.28 226.17)"><tspan x="0" y="0">F14</tspan></text></g>
+                    <g id="F15" class="booth"><rect class="cls-3" x="245.59" y="199.43" width="16.47" height="16.47"/><text class="cls-2" transform="translate(249.28 209.17)"><tspan x="0" y="0">F15</tspan></text></g>
+                    <g id="F16" class="booth"><rect class="cls-3" x="245.59" y="182.43" width="16.47" height="16.47"/><text class="cls-2" transform="translate(249.28 192.17)"><tspan x="0" y="0">F16</tspan></text></g>
+                    <g id="D5" class="booth"><rect class="cls-3" x="278.82" y="231.85" width="16.47" height="16.47"/><text class="cls-2" transform="translate(283.52 241.59)"><tspan x="0" y="0">D5</tspan></text></g>
+                    <g id="D6" class="booth"><rect class="cls-3" x="278.82" y="214.85" width="16.47" height="16.47"/><text class="cls-2" transform="translate(283.52 224.59)"><tspan x="0" y="0">D6</tspan></text></g>
+                    <g id="D7" class="booth"><rect class="cls-3" x="278.82" y="197.85" width="16.47" height="16.47"/><text class="cls-2" transform="translate(283.52 207.59)"><tspan x="0" y="0">D7</tspan></text></g>
+                    <g id="D8" class="booth"><rect class="cls-3" x="278.82" y="180.85" width="16.47" height="16.47"/><text class="cls-2" transform="translate(283.52 190.59)"><tspan x="0" y="0">D8</tspan></text></g>
+                    <g id="D9" class="booth"><rect class="cls-3" x="295.29" y="231.85" width="16.47" height="16.47"/><text class="cls-2" transform="translate(299.98 241.59)"><tspan x="0" y="0">D9</tspan></text></g>
+                    <g id="D10" class="booth"><rect class="cls-3" x="295.29" y="214.85" width="16.47" height="16.47"/><text class="cls-2" transform="translate(298.45 224.59)"><tspan x="0" y="0">D10</tspan></text></g>
+                    <g id="D11" class="booth"><rect class="cls-3" x="295.29" y="197.85" width="16.47" height="16.47"/><text class="cls-2" transform="translate(298.45 207.59)"><tspan x="0" y="0">D11</tspan></text></g>
+                    <g id="D12" class="booth"><rect class="cls-3" x="295.29" y="180.85" width="16.47" height="16.47"/><text class="cls-2" transform="translate(298.45 190.59)"><tspan x="0" y="0">D12</tspan></text></g>
+                    <g id="J21" class="booth"><rect class="cls-3" x="380.58" y="148.16" width="16.47" height="16.47"/><text class="cls-2" transform="translate(384.63 157.9)"><tspan x="0" y="0">J21</tspan></text></g>
+                    <g id="J22" class="booth"><rect class="cls-3" x="380.58" y="131.16" width="16.47" height="16.47"/><text class="cls-2" transform="translate(384.63 140.9)"><tspan x="0" y="0">J22</tspan></text></g>
+                    <g id="J23" class="booth"><rect class="cls-3" x="397.05" y="148.16" width="16.47" height="16.47"/><text class="cls-2" transform="translate(401.09 157.9)"><tspan x="0" y="0">J23</tspan></text></g>
+                    <g id="J24" class="booth"><rect class="cls-3" x="397.05" y="131.16" width="16.47" height="16.47"/><text class="cls-2" transform="translate(401.09 140.9)"><tspan x="0" y="0">J24</tspan></text></g>
+                    <g id="J17" class="booth"><rect class="cls-3" x="330.52" y="148.16" width="16.47" height="16.47"/><text class="cls-2" transform="translate(334.57 157.9)"><tspan x="0" y="0">J17</tspan></text></g>
+                    <g id="J18" class="booth"><rect class="cls-3" x="330.52" y="131.16" width="16.47" height="16.47"/><text class="cls-2" transform="translate(334.57 140.9)"><tspan x="0" y="0">J18</tspan></text></g>
+                    <g id="J19" class="booth"><rect class="cls-3" x="346.99" y="148.16" width="16.47" height="16.47"/><text class="cls-2" transform="translate(351.03 157.9)"><tspan x="0" y="0">J19</tspan></text></g>
+                    <g id="J20" class="booth"><rect class="cls-3" x="346.99" y="131.16" width="16.47" height="16.47"/><text class="cls-2" transform="translate(351.03 140.9)"><tspan x="0" y="0">J20</tspan></text></g>
+                    <g id="D13" class="booth"><rect class="cls-3" x="278.82" y="147.44" width="16.47" height="16.47"/><text class="cls-2" transform="translate(281.98 157.18)"><tspan x="0" y="0">D13</tspan></text></g>
+                    <g id="D14" class="booth"><rect class="cls-3" x="278.82" y="130.44" width="16.47" height="16.47"/><text class="cls-2" transform="translate(281.98 140.18)"><tspan x="0" y="0">D14</tspan></text></g>
+                    <g id="D15" class="booth"><rect class="cls-3" x="295.29" y="147.44" width="16.47" height="16.47"/><text class="cls-2" transform="translate(298.45 157.18)"><tspan x="0" y="0">D15</tspan></text></g>
+                    <g id="D16" class="booth"><rect class="cls-3" x="295.29" y="130.44" width="16.47" height="16.47"/><text class="cls-2" transform="translate(298.45 140.18)"><tspan x="0" y="0">D16</tspan></text></g>
+                    <g id="F21" class="booth"><rect class="cls-3" x="229.12" y="148.44" width="16.47" height="16.47"/><text class="cls-2" transform="translate(232.81 158.17)"><tspan x="0" y="0">F21</tspan></text></g>
+                    <g id="F22" class="booth"><rect class="cls-3" x="229.12" y="131.44" width="16.47" height="16.47"/><text class="cls-2" transform="translate(232.81 141.17)"><tspan x="0" y="0">F22</tspan></text></g>
+                    <g id="F23" class="booth"><rect class="cls-3" x="245.59" y="148.44" width="16.47" height="16.47"/><text class="cls-2" transform="translate(249.28 158.17)"><tspan x="0" y="0">F23</tspan></text></g>
+                    <g id="F24" class="booth"><rect class="cls-3" x="245.59" y="131.44" width="16.47" height="16.47"/><text class="cls-2" transform="translate(249.28 141.17)"><tspan x="0" y="0">F24</tspan></text></g>
+                    <g id="F17" class="booth"><rect class="cls-3" x="179.82" y="148.47" width="16.47" height="16.47"/><text class="cls-2" transform="translate(183.52 158.21)"><tspan x="0" y="0">F17</tspan></text></g>
+                    <g id="F18" class="booth"><rect class="cls-3" x="179.82" y="131.48" width="16.47" height="16.47"/><text class="cls-2" transform="translate(183.52 141.21)"><tspan x="0" y="0">F18</tspan></text></g>
+                    <g id="F19" class="booth"><rect class="cls-3" x="196.29" y="148.47" width="16.47" height="16.47"/><text class="cls-2" transform="translate(199.99 158.21)"><tspan x="0" y="0">F19</tspan></text></g>
+                    <g id="F20" class="booth"><rect class="cls-3" x="196.29" y="131.48" width="16.47" height="16.47"/><text class="cls-2" transform="translate(199.99 141.21)"><tspan x="0" y="0">F20</tspan></text></g>
+                    <g id="E26" class="booth"><rect class="cls-3" x="92.04" y="148.89" width="16.47" height="16.47"/><text class="cls-2" transform="translate(95.72 158.63)"><tspan x="0" y="0">E26</tspan></text></g>
+                    <g id="E27" class="booth"><rect class="cls-3" x="92.04" y="131.89" width="16.47" height="16.47"/><text class="cls-2" transform="translate(95.72 141.63)"><tspan x="0" y="0">E27</tspan></text></g>
+                    <g id="E28" class="booth"><rect class="cls-3" x="92.04" y="114.9" width="16.47" height="16.47"/><text class="cls-2" transform="translate(95.72 124.63)"><tspan x="0" y="0">E28</tspan></text></g>
+                    <g id="E29" class="booth"><rect class="cls-3" x="92.04" y="97.9" width="16.47" height="16.47"/><text class="cls-2" transform="translate(95.72 107.63)"><tspan x="0" y="0">E29</tspan></text></g>
+                    <g id="E30" class="booth"><rect class="cls-3" x="92.04" y="80.9" width="16.47" height="16.47"/><text class="cls-2" transform="translate(95.72 90.64)"><tspan x="0" y="0">E30</tspan></text></g>
+                    <g id="E31" class="booth"><rect class="cls-3" x="125.06" y="149.16" width="16.47" height="16.47"/><text class="cls-2" transform="translate(128.74 158.9)"><tspan x="0" y="0">E31</tspan></text></g>
+                    <g id="E32" class="booth"><rect class="cls-3" x="125.06" y="132.16" width="16.47" height="16.47"/><text class="cls-2" transform="translate(128.74 141.9)"><tspan x="0" y="0">E32</tspan></text></g>
+                    <g id="E33" class="booth"><rect class="cls-3" x="125.06" y="115.16" width="16.47" height="16.47"/><text class="cls-2" transform="translate(128.74 124.9)"><tspan x="0" y="0">E33</tspan></text></g>
+                    <g id="E34" class="booth"><rect class="cls-3" x="125.06" y="98.16" width="16.47" height="16.47"/><text class="cls-2" transform="translate(128.74 107.9)"><tspan x="0" y="0">E34</tspan></text></g>
+                    <g id="E35" class="booth"><rect class="cls-3" x="125.06" y="81.16" width="16.47" height="16.47"/><text class="cls-2" transform="translate(128.74 90.9)"><tspan x="0" y="0">E35</tspan></text></g>
+                    <g id="E36" class="booth"><rect class="cls-3" x="141.53" y="149.16" width="16.47" height="16.47"/><text class="cls-2" transform="translate(145.21 158.9)"><tspan x="0" y="0">E36</tspan></text></g>
+                    <g id="E37" class="booth"><rect class="cls-3" x="141.53" y="132.16" width="16.47" height="16.47"/><text class="cls-2" transform="translate(145.21 141.9)"><tspan x="0" y="0">E37</tspan></text></g>
+                    <g id="E38" class="booth"><rect class="cls-3" x="141.53" y="115.16" width="16.47" height="16.47"/><text class="cls-2" transform="translate(145.21 124.9)"><tspan x="0" y="0">E38</tspan></text></g>
+                    <g id="E39" class="booth"><rect class="cls-3" x="141.53" y="98.16" width="16.47" height="16.47"/><text class="cls-2" transform="translate(145.21 107.9)"><tspan x="0" y="0">E39</tspan></text></g>
+                    <g id="E40" class="booth"><rect class="cls-3" x="141.53" y="81.16" width="16.47" height="16.47"/><text class="cls-2" transform="translate(145.21 90.9)"><tspan x="0" y="0">E40</tspan></text></g>
+                    <g id="F25" class="booth"><rect class="cls-3" x="179.95" y="98.83" width="16.47" height="16.47"/><text class="cls-2" transform="translate(183.64 108.57)"><tspan x="0" y="0">F25</tspan></text></g>
+                    <g id="F26" class="booth"><rect class="cls-3" x="179.95" y="81.84" width="16.47" height="16.47"/><text class="cls-2" transform="translate(183.64 91.57)"><tspan x="0" y="0">F26</tspan></text></g>
+                    <g id="F27" class="booth"><rect class="cls-3" x="196.42" y="98.83" width="16.47" height="16.47"/><text class="cls-2" transform="translate(200.11 108.57)"><tspan x="0" y="0">F27</tspan></text></g>
+                    <g id="F28" class="booth"><rect class="cls-3" x="196.42" y="81.84" width="16.47" height="16.47"/><text class="cls-2" transform="translate(200.11 91.57)"><tspan x="0" y="0">F28</tspan></text></g>
+                    <g id="F29" class="booth"><rect class="cls-3" x="212.88" y="98.83" width="16.47" height="16.47"/><text class="cls-2" transform="translate(216.58 108.57)"><tspan x="0" y="0">F29</tspan></text></g>
+                    <g id="F30" class="booth"><rect class="cls-3" x="212.88" y="81.84" width="16.47" height="16.47"/><text class="cls-2" transform="translate(216.58 91.57)"><tspan x="0" y="0">F30</tspan></text></g>
+                    <g id="F31" class="booth"><rect class="cls-3" x="180.79" y="44.96" width="16.47" height="16.47"/><text class="cls-2" transform="translate(184.48 54.69)"><tspan x="0" y="0">F31</tspan></text></g>
+                    <g id="F32" class="booth"><rect class="cls-3" x="197.26" y="44.96" width="16.47" height="16.47"/><text class="cls-2" transform="translate(200.95 54.69)"><tspan x="0" y="0">F32</tspan></text></g>
+                    <g id="F33" class="booth"><rect class="cls-3" x="213.72" y="44.96" width="16.47" height="16.47"/><text class="cls-2" transform="translate(217.42 54.69)"><tspan x="0" y="0">F33</tspan></text></g>
+                    <g id="E43" class="booth"><rect class="cls-3" x="92.13" y="44.81" width="16.47" height="16.47"/><text class="cls-2" transform="translate(95.81 54.55)"><tspan x="0" y="0">E43</tspan></text></g>
+                    <g id="E44" class="booth"><rect class="cls-3" x="108.6" y="44.81" width="16.47" height="16.47"/><text class="cls-2" transform="translate(112.28 54.55)"><tspan x="0" y="0">E44</tspan></text></g>
+                    <g id="E45" class="booth"><rect class="cls-3" x="125.06" y="44.81" width="16.47" height="16.47"/><text class="cls-2" transform="translate(128.74 54.55)"><tspan x="0" y="0">E45</tspan></text></g>
+                    <g id="E46" class="booth"><rect class="cls-3" x="141.53" y="44.81" width="16.47" height="16.47"/><text class="cls-2" transform="translate(145.21 54.55)"><tspan x="0" y="0">E46</tspan></text></g>
+                    <g id="J25" class="booth"><rect class="cls-3" x="363.6" y="99.37" width="16.47" height="16.47"/><text class="cls-2" transform="translate(367.64 109.1)"><tspan x="0" y="0">J25</tspan></text></g>
+                    <g id="J26" class="booth"><rect class="cls-3" x="380.07" y="99.37" width="16.47" height="16.47"/><text class="cls-2" transform="translate(384.11 109.1)"><tspan x="0" y="0">J26</tspan></text></g>
+                    <g id="J27" class="booth"><rect class="cls-3" x="396.53" y="99.37" width="16.47" height="16.47"/><text class="cls-2" transform="translate(400.58 109.1)"><tspan x="0" y="0">J27</tspan></text></g>
+                    <g id="J28" class="booth"><rect class="cls-3" x="363.6" y="82.37" width="16.47" height="16.47"/><text class="cls-2" transform="translate(367.64 92.1)"><tspan x="0" y="0">J28</tspan></text></g>
+                    <g id="J29" class="booth"><rect class="cls-3" x="380.07" y="82.37" width="16.47" height="16.47"/><text class="cls-2" transform="translate(384.11 92.1)"><tspan x="0" y="0">J29</tspan></text></g>
+                    <g id="J30" class="booth"><rect class="cls-3" x="396.53" y="82.37" width="16.47" height="16.47"/><text class="cls-2" transform="translate(400.58 92.1)"><tspan x="0" y="0">J30</tspan></text></g>
+                    <g id="J31" class="booth"><rect class="cls-3" x="364.29" y="44.96" width="16.47" height="16.47"/><text class="cls-2" transform="translate(368.33 54.69)"><tspan x="0" y="0">J31</tspan></text></g>
+                    <g id="J32" class="booth"><rect class="cls-3" x="380.75" y="44.96" width="16.47" height="16.47"/><text class="cls-2" transform="translate(384.8 54.69)"><tspan x="0" y="0">J32</tspan></text></g>
+                    <g id="J33" class="booth"><rect class="cls-3" x="397.22" y="44.96" width="16.47" height="16.47"/><text class="cls-2" transform="translate(401.27 54.69)"><tspan x="0" y="0">J33</tspan></text></g>
+                    <g id="K21" class="booth"><rect class="cls-3" x="436.61" y="149.36" width="16.47" height="16.47"/><text class="cls-2" transform="translate(440.14 159.1)"><tspan x="0" y="0">K21</tspan></text></g>
+                    <g id="K22" class="booth"><rect class="cls-3" x="436.61" y="132.36" width="16.47" height="16.47"/><text class="cls-2" transform="translate(440.14 142.1)"><tspan x="0" y="0">K22</tspan></text></g>
+                    <g id="K23" class="booth"><rect class="cls-3" x="436.61" y="115.36" width="16.47" height="16.47"/><text class="cls-2" transform="translate(440.14 125.1)"><tspan x="0" y="0">K23</tspan></text></g>
+                    <g id="K24" class="booth"><rect class="cls-3" x="436.61" y="98.37" width="16.47" height="16.47"/><text class="cls-2" transform="translate(440.14 108.1)"><tspan x="0" y="0">K24</tspan></text></g>
+                    <g id="K25" class="booth"><rect class="cls-3" x="436.61" y="81.37" width="16.47" height="16.47"/><text class="cls-2" transform="translate(440.14 91.1)"><tspan x="0" y="0">K25</tspan></text></g>
+                    <g id="K26" class="booth"><rect class="cls-3" x="453.08" y="149.36" width="16.47" height="16.47"/><text class="cls-2" transform="translate(456.61 159.1)"><tspan x="0" y="0">K26</tspan></text></g>
+                    <g id="K27" class="booth"><rect class="cls-3" x="453.08" y="132.36" width="16.47" height="16.47"/><text class="cls-2" transform="translate(456.61 142.1)"><tspan x="0" y="0">K27</tspan></text></g>
+                    <g id="K28" class="booth"><rect class="cls-3" x="453.08" y="115.36" width="16.47" height="16.47"/><text class="cls-2" transform="translate(456.61 125.1)"><tspan x="0" y="0">K28</tspan></text></g>
+                    <g id="K29" class="booth"><rect class="cls-3" x="453.08" y="98.37" width="16.47" height="16.47"/><text class="cls-2" transform="translate(456.61 108.1)"><tspan x="0" y="0">K29</tspan></text></g>
+                    <g id="K30" class="booth"><rect class="cls-3" x="453.08" y="81.37" width="16.47" height="16.47"/><text class="cls-2" transform="translate(456.61 91.1)"><tspan x="0" y="0">K30</tspan></text></g>
+                    <g id="K31" class="booth"><rect class="cls-3" x="486.92" y="149" width="16.47" height="16.47"/><text class="cls-2" transform="translate(490.45 158.74)"><tspan x="0" y="0">K31</tspan></text></g>
+                    <g id="K32" class="booth"><rect class="cls-3" x="486.92" y="132" width="16.47" height="16.47"/><text class="cls-2" transform="translate(490.45 141.74)"><tspan x="0" y="0">K32</tspan></text></g>
+                    <g id="K33" class="booth"><rect class="cls-3" x="486.92" y="115" width="16.47" height="16.47"/><text class="cls-2" transform="translate(490.45 124.74)"><tspan x="0" y="0">K33</tspan></text></g>
+                    <g id="K34" class="booth"><rect class="cls-3" x="486.92" y="98" width="16.47" height="16.47"/><text class="cls-2" transform="translate(490.45 107.74)"><tspan x="0" y="0">K34</tspan></text></g>
+                    <g id="K35" class="booth"><rect class="cls-3" x="486.92" y="81" width="16.47" height="16.47"/><text class="cls-2" transform="translate(490.45 90.74)"><tspan x="0" y="0">K35</tspan></text></g>
+                    <g id="K41" class="booth"><rect class="cls-3" x="436.61" y="44.6" width="16.47" height="16.47"/><text class="cls-2" transform="translate(440.14 54.33)"><tspan x="0" y="0">K41</tspan></text></g>
+                    <g id="K42" class="booth"><rect class="cls-3" x="453.08" y="44.6" width="16.47" height="16.47"/><text class="cls-2" transform="translate(456.61 54.33)"><tspan x="0" y="0">K42</tspan></text></g>
+                    <g id="K43" class="booth"><rect class="cls-3" x="469.55" y="44.6" width="16.47" height="16.47"/><text class="cls-2" transform="translate(473.08 54.33)"><tspan x="0" y="0">K43</tspan></text></g>
+                    <g id="K44" class="booth"><rect class="cls-3" x="486.01" y="44.6" width="16.47" height="16.47"/><text class="cls-2" transform="translate(489.54 54.33)"><tspan x="0" y="0">K44</tspan></text></g>
+                </svg>
+
+                <svg x-show="currentZone === 'outdoor'" id="outdoor-svg" viewBox="0 0 1417.44 930.24" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" class="w-full h-full" x-cloak>
+                    <image width="2953" height="1938" transform="translate(0 -.36) scale(.48)" href="https://i.imgur.com/1OdmXii.jpeg" opacity="0.5"/>
+                    
+                    <g id="A1" class="booth"><rect x="271.00" y="566.78" width="42.63" height="43.11"/><text transform="translate(282.64 594.07)"><tspan>A1</tspan></text></g>
+                     <g id="A3" class="booth"><rect x="356.25" y="566.78" width="42.63" height="43.11"/><text transform="translate(367.89 594.07)"><tspan>A3</tspan></text></g>
+                    <g id="A4" class="booth"><rect x="398.88" y="566.78" width="42.63" height="43.11"/><text transform="translate(410.51 594.07)"><tspan>A4</tspan></text></g>
+                    <g id="A5" class="booth"><rect x="271.00" y="480.58" width="42.63" height="43.11"/><text transform="translate(282.64 507.87)"><tspan>A5</tspan></text></g>
+                    <g id="A6" class="booth"><rect x="313.63" y="480.58" width="42.63" height="43.11"/><text transform="translate(325.26 507.87)"><tspan>A6</tspan></text></g>
+                    <g id="A7" class="booth"><rect x="356.25" y="480.58" width="42.63" height="43.11"/><text transform="translate(367.89 507.87)"><tspan>A7</tspan></text></g>
+                    <g id="A8" class="booth"><rect x="398.88" y="480.58" width="42.63" height="43.11"/><text transform="translate(410.51 507.87)"><tspan>A8</tspan></text></g>
+                    <g id="A9" class="booth"><rect x="271.00" y="437.47" width="42.63" height="43.11"/><text transform="translate(282.64 464.76)"><tspan>A9</tspan></text></g>
+                    <g id="A10" class="booth"><rect x="313.63" y="437.47" width="42.63" height="43.11"/><text transform="translate(320.86 464.76)"><tspan>A10</tspan></text></g>
+                    <g id="A11" class="booth"><rect x="356.25" y="437.47" width="42.63" height="43.11"/><text transform="translate(364.08 464.76)"><tspan>A11</tspan></text></g>
+                    <g id="A12" class="booth"><rect x="398.88" y="437.47" width="42.63" height="43.11"/><text transform="translate(406.11 464.76)"><tspan>A12</tspan></text></g>
+                    <g id="A13" class="booth"><rect x="271.00" y="355.13" width="42.63" height="43.11"/><text transform="translate(278.24 382.42)"><tspan>A13</tspan></text></g>
+                    <g id="A14" class="booth"><rect x="313.63" y="355.13" width="42.63" height="43.11"/><text transform="translate(320.86 382.42)"><tspan>A14</tspan></text></g>
+                    <g id="A15" class="booth"><rect x="356.25" y="355.13" width="42.63" height="43.11"/><text transform="translate(363.49 382.42)"><tspan>A15</tspan></text></g>
+                    <g id="A16" class="booth"><rect x="398.88" y="355.13" width="42.63" height="43.11"/><text transform="translate(406.11 382.42)"><tspan>A16</tspan></text></g>
+                    <g id="C1" class="booth"><rect x="562.45" y="566.78" width="42.63" height="43.11"/><text transform="translate(573.65 594.07)"><tspan>C1</tspan></text></g>
+                    <g id="C2" class="booth"><rect x="605.08" y="566.78" width="42.63" height="43.11"/><text transform="translate(616.28 594.07)"><tspan>C2</tspan></text></g>
+                    <g id="C3" class="booth"><rect x="647.7" y="566.78" width="42.63" height="43.11"/><text transform="translate(658.91 594.07)"><tspan>C3</tspan></text></g>
+                    <g id="C4" class="booth"><rect x="690.33" y="566.78" width="42.63" height="43.11"/><text transform="translate(701.53 594.07)"><tspan>C4</tspan></text></g>
+                    <g id="C5" class="booth"><rect x="732.96" y="566.78" width="42.63" height="43.11"/><text transform="translate(744.16 594.07)"><tspan>C5</tspan></text></g>
+                    <g id="C6" class="booth"><rect x="775.58" y="566.78" width="42.63" height="43.11"/><text transform="translate(786.78 594.07)"><tspan>C6</tspan></text></g>
+                    <g id="C7" class="booth"><rect x="818.21" y="566.78" width="42.63" height="43.11"/><text transform="translate(829.41 594.07)"><tspan>C7</tspan></text></g>
+                    <g id="C8" class="booth"><rect x="560.62" y="482.67" width="42.63" height="43.11"/><text transform="translate(571.82 509.97)"><tspan>C8</tspan></text></g>
+                    <g id="C9" class="booth"><rect x="603.24" y="482.67" width="42.63" height="43.11"/><text transform="translate(614.44 509.97)"><tspan>C9</tspan></text></g>
+                    <g id="C10" class="booth"><rect x="645.87" y="482.67" width="42.63" height="43.11"/><text transform="translate(652.67 509.97)"><tspan>C10</tspan></text></g>
+                    <g id="C11" class="booth"><rect x="688.49" y="482.67" width="42.63" height="43.11"/><text transform="translate(695.88 509.97)"><tspan>C11</tspan></text></g>
+                    <g id="C12" class="booth"><rect x="731.12" y="482.67" width="42.63" height="43.11"/><text transform="translate(737.92 509.97)"><tspan>C12</tspan></text></g>
+                    <g id="C13" class="booth"><rect x="773.75" y="482.67" width="42.63" height="43.11"/><text transform="translate(780.55 509.97)"><tspan>C13</tspan></text></g>
+                    <g id="C14" class="booth"><rect x="816.37" y="482.67" width="42.63" height="43.11"/><text transform="translate(823.17 509.97)"><tspan>C14</tspan></text></g>
+                    <g id="C15" class="booth"><rect x="560.62" y="440.34" width="42.63" height="43.11"/><text transform="translate(567.42 467.63)"><tspan>C15</tspan></text></g>
+                    <g id="C16" class="booth"><rect x="603.24" y="440.34" width="42.63" height="43.11"/><text transform="translate(610.04 467.63)"><tspan>C16</tspan></text></g>
+                    <g id="C17" class="booth"><rect x="645.87" y="440.34" width="42.63" height="43.11"/><text transform="translate(652.67 467.63)"><tspan>C17</tspan></text></g>
+                    <g id="C18" class="booth"><rect x="688.49" y="440.34" width="42.63" height="43.11"/><text transform="translate(695.29 467.63)"><tspan>C18</tspan></text></g>
+                    <g id="C19" class="booth"><rect x="731.12" y="440.34" width="42.63" height="43.11"/><text transform="translate(737.92 467.63)"><tspan>C19</tspan></text></g>
+                    <g id="C20" class="booth"><rect x="773.75" y="440.34" width="42.63" height="43.11"/><text transform="translate(780.55 467.63)"><tspan>C20</tspan></text></g>
+                    <g id="C21" class="booth"><rect x="816.37" y="440.34" width="42.63" height="43.11"/><text transform="translate(823.17 467.63)"><tspan>C21</tspan></text></g>
+                    <g id="C22" class="booth"><rect x="561.45" y="357.13" width="42.63" height="43.11"/><text transform="translate(568.25 384.42)"><tspan>C22</tspan></text></g>
+                    <g id="C23" class="booth"><rect x="604.08" y="357.13" width="42.63" height="43.11"/><text transform="translate(610.88 384.42)"><tspan>C23</tspan></text></g>
+                    <g id="C24" class="booth"><rect x="646.7" y="357.13" width="42.63" height="43.11"/><text transform="translate(653.51 384.42)"><tspan>C24</tspan></text></g>
+                    <g id="C25" class="booth"><rect x="689.33" y="357.13" width="42.63" height="43.11"/><text transform="translate(696.13 384.42)"><tspan>C25</tspan></text></g>
+                    <g id="C26" class="booth"><rect x="731.96" y="357.13" width="42.63" height="43.11"/><text transform="translate(738.76 384.42)"><tspan>C26</tspan></text></g>
+                    <g id="C27" class="booth"><rect x="774.58" y="357.13" width="42.63" height="43.11"/><text transform="translate(781.38 384.42)"><tspan>C27</tspan></text></g>
+                    <g id="C28" class="booth"><rect x="817.21" y="357.13" width="42.63" height="43.11"/><text transform="translate(824.01 384.42)"><tspan>C28</tspan></text></g>
+                    <g id="D1" class="booth"><rect x="966.18" y="566.78" width="42.63" height="43.11"/><text transform="translate(977.38 594.07)"><tspan>D1</tspan></text></g>
+                    <g id="D2" class="booth"><rect x="1008.81" y="566.78" width="42.63" height="43.11"/><text transform="translate(1020.01 594.07)"><tspan>D2</tspan></text></g>
+                    <g id="D3" class="booth"><rect x="1051.43" y="566.78" width="42.63" height="43.11"/><text transform="translate(1062.63 594.07)"><tspan>D3</tspan></text></g>
+                    <g id="D4" class="booth"><rect x="1094.06" y="566.78" width="42.63" height="43.11"/><text transform="translate(1105.26 594.07)"><tspan>D4</tspan></text></g>
+                    <g id="D5" class="booth"><rect x="966.18" y="482.67" width="42.63" height="43.11"/><text transform="translate(977.38 509.97)"><tspan>D5</tspan></text></g>
+                    <g id="D6" class="booth"><rect x="1008.81" y="482.67" width="42.63" height="43.11"/><text transform="translate(1020.01 509.97)"><tspan>D6</tspan></text></g>
+                    <g id="D7" class="booth"><rect x="1051.43" y="482.67" width="42.63" height="43.11"/><text transform="translate(1062.63 509.97)"><tspan>D7</tspan></text></g>
+                    <g id="D8" class="booth"><rect x="1094.06" y="482.67" width="42.63" height="43.11"/><text transform="translate(1105.26 509.97)"><tspan>D8</tspan></text></g>
+                    <g id="D9" class="booth"><rect x="966.18" y="440.34" width="42.63" height="43.11"/><text transform="translate(977.38 467.63)"><tspan>D9</tspan></text></g>
+                    <g id="D10" class="booth"><rect x="1008.81" y="440.34" width="42.63" height="43.11"/><text transform="translate(1015.61 467.63)"><tspan>D10</tspan></text></g>
+                    <g id="D11" class="booth"><rect x="1051.43" y="440.34" width="42.63" height="43.11"/><text transform="translate(1058.23 467.63)"><tspan>D11</tspan></text></g>
+                    <g id="D12" class="booth"><rect x="1094.06" y="440.34" width="42.63" height="43.11"/><text transform="translate(1100.86 467.63)"><tspan>D12</tspan></text></g>
+                    <g id="D13" class="booth"><rect x="966.18" y="357.13" width="42.63" height="43.11"/><text transform="translate(972.98 384.42)"><tspan>D13</tspan></text></g>
+                    <g id="D14" class="booth"><rect x="1008.81" y="357.13" width="42.63" height="43.11"/><text transform="translate(1015.61 384.42)"><tspan>D14</tspan></text></g>
+                    <g id="D15" class="booth"><rect x="1051.43" y="357.13" width="42.63" height="43.11"/><text transform="translate(1058.23 384.42)"><tspan>D15</tspan></text></g>
+                    <g id="D16" class="booth"><rect x="1094.06" y="357.13" width="42.63" height="43.11"/><text transform="translate(1100.86 384.42)"><tspan>D16</tspan></text></g>
+                </svg>
+            </div>
+
+            <div x-show="tooltip.visible" x-bind:style="`top: ${tooltip.y}px; left: ${tooltip.x}px`" class="tooltip" x-cloak>
+                <div x-html="tooltip.content"></div>
+            </div>
+        </div>
+
+        <div x-show="selectedBooths.length > 0" x-transition class="fixed bottom-0 left-0 right-0 z-50 p-4">
+            <div class="max-w-7xl mx-auto neu-panel p-4 flex flex-col sm:flex-row justify-between items-center gap-4 bg-opacity-95 backdrop-blur-md">
+                <div class="flex-1 w-full">
+                    <div class="flex flex-wrap gap-2">
+                        <template x-for="booth in selectedBooths" :key="booth">
+                            <div class="neu-pressed px-3 py-1 rounded-lg flex items-center gap-3">
+                                <span class="font-bold text-pink-700 text-sm" x-text="booth"></span>
+                                <span class="text-[10px] text-gray-600" x-text="'SGD ' + getPrice(booth).toLocaleString()"></span>
+                                <button @click="toggleSelection(booth)" class="text-red-400 hover:text-red-600"><i class="fas fa-times"></i></button>
+                            </div>
+                        </template>
+                    </div>
+                </div>
+                <div class="flex items-center gap-6 w-full sm:w-auto justify-between sm:justify-end">
+                    <div class="text-right">
+                        <div class="text-xs text-gray-500" x-text="t('totalFullPayment')"></div>
+                        <div class="text-xl font-bold text-pink-600" x-text="'SGD ' + totalPrice.toLocaleString()"></div>
+                    </div>
+                    <button @click="modals.booking = true" class="px-8 py-3 neu-btn-primary font-bold shadow-lg"><span x-text="t('proceed')"></span> <i class="fas fa-arrow-right ml-2"></i></button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="neu-panel mt-4 p-6 rounded-none rounded-t-2xl mx-2 mb-0 flex-none" style="background: var(--bg-color);">
+        <div class="max-w-7xl mx-auto flex flex-row justify-between items-center relative z-10">
+            <div class="social-media-icons flex flex-row gap-4">
+                <a href="https://www.facebook.com/absolutbazaar" target="_blank" class="neu-icon-btn"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/absolutbazaar" target="_blank" class="neu-icon-btn"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.tiktok.com/@absolutevent" target="_blank" class="neu-icon-btn"><i class="fab fa-tiktok"></i></a>
+            </div>
+            <div class="flex items-center">
+                <div class="text-right mr-3">
+                    <h3 class="font-bold text-sm text-gray-700">Absolut Bazaar</h3>
+                    <p class="text-pink-500 text-[10px]">Contact: info@absolutevent.my</p>
+                </div>
+                <div class="logo-container"><img src="https://i.imgur.com/uikzokX.png" alt="Absolut Bazaar" class="h-6 w-6"></div>
+            </div>
+        </div>
+    </footer>
+
+    <div x-show="modals.booking" class="fixed inset-0 neu-modal-overlay z-50 flex items-center justify-center p-4" x-cloak>
+        <div class="neu-panel max-w-xl w-full max-h-[90vh] overflow-y-auto p-5 relative bg-white">
+            <div class="flex justify-between items-center mb-4 border-b border-gray-200 pb-4">
+                <h2 class="text-2xl font-bold text-gray-800 flex items-center"><i class="fas fa-file-signature text-pink-500 mr-3"></i> <span x-text="t('bookingForm')"></span></h2>
+                <button @click="modals.booking = false" class="text-gray-400 hover:text-pink-600 transition"><i class="fas fa-times text-xl"></i></button>
+            </div>
+            <form @submit.prevent="generateSummary" class="space-y-4">
+                
+                <input type="text" x-model="honeypot" class="perangkap-diam" autocomplete="off" tabindex="-1">
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div><label class="block text-xs font-bold text-gray-500 uppercase mb-2 ml-1" x-text="t('companyName') + ' *'"></label><input type="text" x-model="form.companyName" required class="w-full neu-input"></div>
+                    <div><label class="block text-xs font-bold text-gray-500 uppercase mb-2 ml-1" x-text="t('brandName') + ' *'"></label><input type="text" x-model="form.brandName" required class="w-full neu-input"></div>
+                    <div><label class="block text-xs font-bold text-gray-500 uppercase mb-2 ml-1" x-text="t('pic') + ' *'"></label><input type="text" x-model="form.personInCharge" required class="w-full neu-input"></div>
+                    <div><label class="block text-xs font-bold text-gray-500 uppercase mb-2 ml-1" x-text="t('phone') + ' *'"></label><input type="tel" x-model="form.phoneNumber" required class="w-full neu-input" placeholder="+65..."></div>
+                    <div class="md:col-span-2"><label class="block text-xs font-bold text-gray-500 uppercase mb-2 ml-1" x-text="t('email') + ' *'"></label><input type="email" x-model="form.email" required class="w-full neu-input"></div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div><label class="block text-xs font-bold text-gray-500 uppercase mb-2 ml-1">Social Media</label><input type="url" x-model="form.socialMedia" class="w-full neu-input"></div>
+                    <div><label class="block text-xs font-bold text-gray-500 uppercase mb-2 ml-1" x-text="t('sellingItems') + ' *'"></label><input type="text" x-model="form.sellingItems" required class="w-full neu-input"></div>
+                </div>
+                <div><label class="block text-xs font-bold text-gray-500 uppercase mb-2 ml-1" x-text="t('billingAddress') + ' *'"></label><textarea x-model="form.billingAddress" required rows="2" class="w-full neu-input"></textarea></div>
+                <div class="flex items-start gap-3 mt-2"><input type="checkbox" required class="mt-1 accent-pink-600"><p class="text-xs text-gray-600" x-text="t('terms')"></p></div>
+                <div class="flex gap-4 pt-4"><button type="button" @click="modals.booking = false" class="flex-1 py-3 neu-btn" x-text="t('cancel')"></button><button type="submit" class="flex-1 py-3 neu-btn-primary font-bold" x-text="t('reviewSummary')"></button></div>
+            </form>
+        </div>
+    </div>
+
+    <div x-show="modals.summary" class="fixed inset-0 neu-modal-overlay z-50 flex items-center justify-center p-4" x-cloak>
+        <div class="neu-panel max-w-xl w-full max-h-[90vh] overflow-y-auto p-6 relative bg-white">
+            <div class="text-center mb-6 border-b border-gray-200 pb-4"><h2 class="text-2xl font-bold text-gray-800" x-text="t('confirmBooking')"></h2></div>
+            <div class="space-y-6">
+                <div class="neu-pressed p-4 rounded-xl">
+                    <div class="text-xs text-gray-500 uppercase font-bold mb-2" x-text="t('customerDetails')"></div>
+                    <div class="text-sm font-bold text-gray-800" x-text="form.companyName"></div>
+                    <div class="text-sm text-gray-600">PIC: <span x-text="form.personInCharge"></span></div>
+                    <div class="text-sm text-gray-600">Phone: <span x-text="form.phoneNumber"></span></div>
+                    <div class="text-sm text-gray-600 mt-1"><strong>Selling:</strong> <span x-text="form.sellingItems"></span></div>
+                </div>
+                <div>
+                    <h3 class="font-bold text-gray-700 mb-2" x-text="t('selectedBooths')"></h3>
+                    <div class="space-y-2 mb-4">
+                        <template x-for="booth in selectedBooths" :key="booth">
+                            <div class="flex justify-between items-center text-sm px-2 border-b border-dashed border-gray-300 pb-1">
+                                <span>Booth <strong x-text="booth"></strong></span><span class="text-gray-600" x-text="'SGD ' + getPrice(booth).toLocaleString()"></span>
+                            </div>
+                        </template>
+                    </div>
+                    <div class="neu-pressed p-4 rounded-xl flex justify-between items-center mb-2"><span class="text-gray-600 font-bold" x-text="t('totalFullPayment')"></span><span class="font-bold text-lg text-pink-600" x-text="'SGD ' + totalPrice.toLocaleString()"></span></div>
+                </div>
+                <div class="pt-4 flex flex-col gap-3">
+                    <button @click="handleBookingAction('absolut')" class="w-full py-4 bg-green-500 hover:bg-green-600 text-white rounded-xl shadow-lg flex justify-center items-center font-bold transition"><i class="fab fa-whatsapp text-2xl mr-2"></i> <span x-text="t('sendAbsolut')"></span></button>
+                    <button @click="handleBookingAction('elevento')" class="w-full py-4 bg-teal-500 hover:bg-teal-600 text-white rounded-xl shadow-lg flex justify-center items-center font-bold transition"><i class="fab fa-whatsapp text-2xl mr-2"></i> <span x-text="t('sendEvento')"></span></button>
+                    <button @click="handleBookingAction('copy')" class="w-full py-3 neu-btn text-sm flex justify-center items-center font-bold text-gray-600"><i class="fas fa-copy mr-2"></i> <span x-text="t('copySummary')"></span></button>
+                    <button @click="modals.summary = false; modals.booking = true" class="w-full py-2 text-xs text-gray-400 hover:text-gray-600" x-text="t('backToEdit')"></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div x-show="modals.success" class="fixed inset-0 neu-modal-overlay z-[70] flex items-center justify-center p-4" x-cloak>
+        <div class="neu-panel max-w-md w-full p-8 relative animate-fade-in-up bg-white text-center">
+            <div class="mb-4"><div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto text-green-500 text-3xl shadow-md"><i class="fas fa-check"></i></div></div>
+            <h3 class="text-xl font-bold text-gray-800 mb-2" x-text="t('bookingGenerated')"></h3>
+            <p class="text-sm text-gray-600 leading-relaxed mb-6" x-text="t('successMsg')"></p>
+            <button @click="modals.success = false" class="px-8 py-3 neu-btn-primary font-bold shadow-lg w-full" x-text="t('okay')"></button>
+        </div>
+    </div>
+
+    <script>
+        var player; var isPlayerReady = false;
+        function onYouTubeIframeAPIReady() { player = new YT.Player('player', { height: '0', width: '0', videoId: 'EA_BrwGx8S0', playerVars: { 'playsinline': 1, 'controls': 0, 'loop': 1, 'playlist': 'EA_BrwGx8S0' }, events: { 'onReady': onPlayerReady } }); }
+        function onPlayerReady(event) { event.target.mute(); event.target.playVideo(); isPlayerReady = true; }
+        function tryUnmuteAudio() { if (isPlayerReady && player && typeof player.unMute === 'function') { player.unMute(); player.setVolume(100); player.playVideo(); } document.removeEventListener('click', tryUnmuteAudio); document.removeEventListener('touchstart', tryUnmuteAudio); }
+        document.addEventListener('click', tryUnmuteAudio); document.addEventListener('touchstart', tryUnmuteAudio);
+
+        // --- SUPABASE CONFIG ---
+        const { createClient } = supabase;
+        const supabaseUrl = 'https://xnmymibmzrlirneyswjd.supabase.co'; 
+        const supabaseKey = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InhubXltaWJtenJsaXJuZXlzd2pkIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjY2NTAwODMsImV4cCI6MjA4MjIyNjA4M30.pmT4gtAiOtmffG-6jwF7ET1UFDqysVwTdTESkDJT9Rs'; 
+        const supabaseClient = createClient(supabaseUrl, supabaseKey);
+
+        document.addEventListener('alpine:init', () => {
+            Alpine.data('boothSystem', () => ({
+                currentZone: 'indoor', loading: true, boothData: {}, selectedBooths: [], showLegend: false, lang: 'en', isMuted: true,
+                dataCache: { indoor: null, outdoor: null },
+                modals: { welcome: true, booking: false, summary: false, success: false },
+                tooltip: { visible: false, x: 0, y: 0, content: '', id: '' },
+                notification: { visible: false, title: '', message: '', icon: '' },
+                searchQuery: '',
+                form: { companyName: '', brandName: '', personInCharge: '', phoneNumber: '', email: '', socialMedia: '', sellingItems: '', billingAddress: '' },
+                
+                honeypot: '', // VARIABLE UNTUK HONEYPOT
+
+                zoomLevel: 1, panX: 0, panY: 0, isDragging: false, startX: 0, startY: 0, initialPinchDist: null, initialZoom: 1,
+
+                translations: {
+                    en: { welcome: "Welcome to", step1: "<strong>Zoom & Pan</strong> to explore.", step2: "Click <strong>Available Booths</strong> to select.", step3: "<strong>Full Payment</strong> is required.", step4: "All F&B vendors must possess a <strong>WSQ Level 1 Food Safety Certificate</strong>.", moreDetails: "More Details", step5: "International vendors may contact our <strong>official logistic panel</strong> for transportation arrangements.", schedule: "Event Schedule (Tentative)", understand: "I Understand", help: "HELP", selected: "Selected", searchPlaceholder: "SEARCH BOOTH...", indoor: "Indoor Hall", outdoor: "Outdoor", partners: "Official Partners", showLegend: "Show Legend", hideLegend: "Hide Legend", totalFullPayment: "Total (Full Payment)", proceed: "Proceed", bookingForm: "Booking Form", companyName: "Company Name", brandName: "Brand Name", pic: "Person in Charge", phone: "Phone (WhatsApp)", email: "Email Address", sellingItems: "Selling Items", billingAddress: "Billing Address", terms: "I understand that this is a booking request subject to approval.", cancel: "Cancel", reviewSummary: "Review Summary", confirmBooking: "Confirm Booking", customerDetails: "Customer Details", selectedBooths: "Selected Booths", sendAbsolut: "Send to Absolut (+60)", sendEvento: "Send to El Evento (+65)", copySummary: "Copy Booking Summary", backToEdit: "Back to Edit", bookingGenerated: "Booking Generated!", successMsg: "Kindly send booking summary to our sales representative.\nThank you for your booking. Our team will get in touch with you within 24 hours.", okay: "Okay, Got it!" },
+                    bm: { welcome: "Selamat Datang ke", step1: "<strong>Zoom & Pan</strong> untuk meneroka.", step2: "Klik <strong>Booth Kosong</strong> untuk memilih.", step3: "<strong>Bayaran Penuh</strong> diperlukan.", step4: "Semua vendor F&B mesti mempunyai <strong>Sijil Keselamatan Makanan WSQ Tahap 1</strong>.", moreDetails: "Maklumat Lanjut", step5: "Vendor antarabangsa boleh menghubungi <strong>panel logistik rasmi</strong> kami untuk urusan pengangkutan.", schedule: "Jadual Acara (Tentatif)", understand: "Saya Faham", help: "BANTUAN", selected: "Dipilih", searchPlaceholder: "CARI BOOTH...", indoor: "Dewan Dalam", outdoor: "Luar", partners: "Rakan Rasmi", showLegend: "Papar Petunjuk", hideLegend: "Tutup Petunjuk", totalFullPayment: "Jumlah (Bayaran Penuh)", proceed: "Teruskan", bookingForm: "Borang Tempahan", companyName: "Nama Syarikat", brandName: "Nama Brand", pic: "Penanggungjawab (PIC)", phone: "Telefon (WhatsApp)", email: "Alamat Emel", sellingItems: "Produk Jualan", billingAddress: "Alamat Bil", terms: "Saya faham bahawa ini adalah permohonan tempahan tertakluk kepada kelulusan.", cancel: "Batal", reviewSummary: "Semak Ringkasan", confirmBooking: "Sahkan Tempahan", customerDetails: "Butiran Pelanggan", selectedBooths: "Booth Dipilih", sendAbsolut: "Hantar ke Absolut (+60)", sendEvento: "Hantar ke El Evento (+65)", copySummary: "Salin Ringkasan", backToEdit: "Kembali Edit", bookingGenerated: "Tempahan Dijana!", successMsg: "Sila hantar ringkasan tempahan kepada wakil jualan kami.\nTerima kasih atas tempahan anda. Pasukan kami akan menghubungi anda dalam masa 24 jam.", okay: "Baik, Faham!" }
+                },
+
+                toggleLang() { this.lang = this.lang === 'en' ? 'bm' : 'en'; },
+                t(key) { return this.translations[this.lang][key] || key; },
+                
+                async initSystem() { 
+                    this.fetchBooths(); 
+                    setTimeout(() => this.fetchBooths(true, 'outdoor'), 500);
+                    this.updateTransform();
+                    setInterval(() => this.backgroundSync(), 15000); 
+                    document.addEventListener('click', () => { if(player && !player.isMuted()) this.isMuted = false; }, { once: true });
+                },
+
+                toggleSound() { if (isPlayerReady) { if (this.isMuted) { player.unMute(); this.isMuted = false; this.showNotif('Music On', 'Background music playing', 'fas fa-music'); } else { player.mute(); this.isMuted = true; this.showNotif('Music Off', 'Background music muted', 'fas fa-volume-mute'); } } },
+                closeWelcome() { this.modals.welcome = false; if(isPlayerReady) { player.unMute(); player.setVolume(100); player.playVideo(); this.isMuted = false; } },
+                
+                switchZone(zone) { 
+                    this.currentZone = zone; this.selectedBooths = []; this.resetZoom(); 
+                    if (this.dataCache[zone]) { this.boothData = this.dataCache[zone]; this.loading = false; setTimeout(() => this.refreshVisuals(), 50); this.fetchBooths(true); } 
+                    else { this.boothData = {}; this.loading = true; this.fetchBooths(); }
+                },
+                
+                async fetchBooths(isBackground = false, specificZone = null) {
+                    try {
+                        const targetZone = specificZone || this.currentZone;
+                        const tableName = targetZone === 'indoor' ? 'booths_indoor' : 'booths_outdoor';
+                        let { data, error } = await supabaseClient.from(tableName).select('*');
+
+                        if (error) throw error;
+
+                        const mappedData = {};
+                        if (data) { data.forEach(booth => { mappedData[booth.id] = { id: booth.id, status: booth.status, price: booth.price, category: booth.category }; }); }
+
+                        this.dataCache[targetZone] = mappedData;
+                        if (!specificZone || specificZone === this.currentZone) { this.boothData = mappedData; }
+                        if(!isBackground && (!specificZone || specificZone === this.currentZone)) { this.loading = false; this.refreshVisuals(); }
+                    } catch(e) { console.error("Supabase Error:", e); }
+                },
+
+                async backgroundSync() { await this.fetchBooths(true, 'indoor'); await this.fetchBooths(true, 'outdoor'); },
+                getBoothInfo(id) {
+                    if (this.boothData[id]) return this.boothData[id];
+                    const match = id.match(/^([a-zA-Z]+)(\d)$/); 
+                    if (match) { const zeroId = match[1] + '0' + match[2]; if (this.boothData[zeroId]) return this.boothData[zeroId]; }
+                    return null;
+                },
+                refreshVisuals() {
+                    const container = this.$refs.floorplanContainer;
+                    container.querySelectorAll('.booth').forEach(el => {
+                        const id = el.id;
+                        el.onmouseenter = (e) => this.showTooltip(e, id); el.onmouseleave = () => this.hideTooltip();
+                        el.onclick = () => this.toggleSelection(id);
+                        el.classList.remove('status-sold', 'status-available', 'selected', 'price-2500', 'price-2800', 'price-1800', 'price-3200', 'price-3500', 'price-3300', 'price-3600');
+                        if (this.selectedBooths.includes(id)) { el.classList.add('selected'); return; }
+                        const info = this.getBoothInfo(id); 
+                        if (!info) return; 
+                        const status = info.status ? info.status.toUpperCase() : 'AVAILABLE';
+                        const price = this.getPrice(id);
+                        if (status.includes('SOLD') || status.includes('BOOK') || status.includes('FULLY PAID') || status.includes('PRE-BOOK')) { el.classList.add('status-sold'); } 
+                        else {
+                            el.classList.add('status-available');
+                            if (price == 2500) el.classList.add('price-2500'); else if (price == 2800) el.classList.add('price-2800'); else if (price == 1800) el.classList.add('price-1800'); else if (price == 3200) el.classList.add('price-3200'); else if (price == 3500) el.classList.add('price-3500'); else if (price == 3300) el.classList.add('price-3300'); else if (price == 3600) el.classList.add('price-3600');
+                        }
+                    });
+                },
+                toggleSelection(id) { this.handleBoothClick(id); },
+                handleBoothClick(id) {
+                    const info = this.getBoothInfo(id);
+                    const status = info ? (info.status || 'AVAILABLE').toUpperCase() : 'AVAILABLE';
+                    if (status.includes('SOLD') || status.includes('BOOK') || status.includes('FULLY PAID') || status.includes('PRE-BOOK')) { this.showNotif('Taken', `Booth ${id} is unavailable`, 'fas fa-lock'); return; }
+                    if (this.selectedBooths.includes(id)) { this.selectedBooths = this.selectedBooths.filter(b => b !== id); } 
+                    else { if (this.selectedBooths.length >= 2) return this.showNotif('Limit', 'Max 2 booths', 'fas fa-exclamation'); this.selectedBooths.push(id); }
+                    this.refreshVisuals();
+                },
+                showTooltip(e, id) {
+                    const info = this.getBoothInfo(id) || {};
+                    const price = this.getPrice(id);
+                    if (price === 0 && !info.status) return; 
+                    const displayId = info.id || id;
+                    const category = info.category && info.category !== '-' ? info.category : (price >= 3000 ? 'F&B' : 'Retail');
+                    const status = info.status || 'AVAILABLE';
+                    this.tooltip.id = id;
+                    this.tooltip.content = `<div class="font-bold text-pink-300">Booth ${displayId}</div><div class="text-[10px] text-gray-300 mb-1 border-b border-gray-600 pb-1">${category}</div><div class="text-xs text-gray-200">Price: SGD ${price > 0 ? price.toLocaleString() : '-'}</div><div class="text-[10px] font-bold mt-1 uppercase ${status==='AVAILABLE'?'text-green-400':'text-red-400'}">${status}</div>`;
+                    this.tooltip.x = e.clientX; this.tooltip.y = e.clientY - 10; this.tooltip.visible = true;
+                },
+                hideTooltip() { this.tooltip.visible = false; },
+                getPrice(id) { const info = this.getBoothInfo(id); if (info && info.price) return parseFloat(info.price); return 0; },
+                get totalPrice() { return this.selectedBooths.reduce((t, id) => t + this.getPrice(id), 0); },
+                showNotif(title, msg, icon) { this.notification = { visible: true, title, message: msg, icon }; setTimeout(() => this.notification.visible = false, 3000); },
+                searchBooth() {
+                    let q = this.searchQuery.trim().toUpperCase();
+                    if (!q) return; 
+                    let el = document.getElementById(q);
+                    if (!el && q.match(/[A-Z]0\d/)) { let altQ = q.replace('0', ''); el = document.getElementById(altQ); }
+                    if (!el && q.match(/[A-Z]\d$/)) { let match = q.match(/([A-Z])(\d)/); let altQ = match[1] + '0' + match[2]; el = document.getElementById(altQ); }
+                    if (el) { el.classList.add('searched'); setTimeout(() => el.classList.remove('searched'), 3000); } 
+                    else { 
+                        if (q.startsWith('C') || q.startsWith('D')) { if(this.currentZone !== 'outdoor') { this.switchZone('outdoor'); setTimeout(() => this.searchBooth(), 500); } } 
+                        else if (['A','B','E','F','G','H','J','K'].includes(q.charAt(0))) { if(this.currentZone !== 'indoor') { this.switchZone('indoor'); setTimeout(() => this.searchBooth(), 500); } } 
+                        else { this.showNotif('Not Found', 'Booth not found', 'fas fa-search'); }
+                    }
+                },
+                
+                generateSummary() { 
+                    // SEMAKAN HONEYPOT (Anti-Spam)
+                    if (this.honeypot !== '') { console.log("Bot dikesan!"); return; }
+                    this.modals.booking = false;
+                    this.modals.summary = true; 
+                },
+                
+                async handleBookingAction(type) {
+                    // 1. Generate ID Tempahan
+                    const refId = 'SGP' + Math.floor(100000 + Math.random() * 900000);
+                    
+                    // 2. Tentukan Kategori (Ambil dari booth pertama yang dipilih)
+                    let boothCategory = '-';
+                    if (this.selectedBooths.length > 0) {
+                        const firstBooth = this.getBoothInfo(this.selectedBooths[0]);
+                        if (firstBooth && firstBooth.category) {
+                            boothCategory = firstBooth.category;
+                        } else {
+                            const price = this.getPrice(this.selectedBooths[0]);
+                            boothCategory = price >= 3000 ? 'F&B' : 'Retail';
+                        }
+                    }
+
+                    // 3. Susun data ikut sebiji column Supabase 'bookings' table
+                    const bookingPayload = {
+                        booking_id: refId,                 // Col A
+                        company_name: this.form.companyName, // Col C
+                        brand_name: this.form.brandName,     // Col D
+                        pic_name: this.form.personInCharge,  // Col E
+                        phone_number: this.form.phoneNumber, // Col F
+                        email: this.form.email,              // Col G
+                        category: boothCategory,             // Col H (Auto detect)
+                        selling_items: this.form.sellingItems, // Col I
+                        booth_ids: this.selectedBooths.join(', '), // Col J
+                        total_price: this.totalPrice,        // Col K
+                        deposit: this.totalPrice,            // Col L (Full Payment = Deposit)
+                        billing_address: this.form.billingAddress, // Col M
+                        social_media: this.form.socialMedia  // Col N
+                    };
+
+                    // 4. Hantar ke Supabase Table (bookings)
+                    try {
+                        const { error } = await supabaseClient
+                            .from('bookings')
+                            .insert([bookingPayload]);
+
+                        if (error) {
+                            console.error("Supabase Error:", error);
+                            this.showNotif('Error', 'Gagal simpan tempahan. Sila cuba lagi.', 'fas fa-times');
+                            return; // Stop kalau error
+                        }
+                        
+                    } catch(err) { 
+                        console.error("System Error:", err);
+                        return;
+                    }
+
+                    // 5. Generate WhatsApp Message
+                    let msg = `*ABSOLUT BAZAAR SINGAPORE 2026*\n`;
+                    msg += `SINGAPORE EXPO\n6-8 MARCH 2026\n\n`;
+                    msg += `Booking ID: ${refId}\nCompany: ${this.form.companyName}\nBrand: ${this.form.brandName}\n`;
+                    msg += `Selected Booths: ${this.selectedBooths.join(', ')}\nTotal: SGD ${this.totalPrice.toLocaleString()}\n`;
+                    msg += `Category: ${boothCategory}\nItems: ${this.form.sellingItems}\n`;
+                    msg += `\nThank you!`;
+
+                    if (type === 'absolut') window.open(`https://wa.me/60176831247?text=${encodeURIComponent(msg)}`, '_blank');
+                    else if (type === 'elevento') window.open(`https://wa.me/6587542472?text=${encodeURIComponent(msg)}`, '_blank');
+                    else if (type === 'copy') { navigator.clipboard.writeText(msg).then(() => this.showNotif('Copied', 'Booking summary copied', 'fas fa-copy')); }
+
+                    confetti({ particleCount: 150, spread: 70, origin: { y: 0.6 } });
+                    this.modals.summary = false; this.modals.success = true;
+                    this.selectedBooths = []; this.refreshVisuals();
+                },
+                
+                // --- TOUCH & DRAG LOGIC (Kekal dari file asal) ---
+                startDrag(e) { 
+                    if(e.target.closest('.booth')) return;
+                    if (e.type === 'mousedown') {
+                        this.isDragging = true;
+                        this.startX = e.clientX - this.panX;
+                        this.startY = e.clientY - this.panY;
+                        const move = (ev) => { if(!this.isDragging) return; ev.preventDefault(); this.panX = ev.clientX - this.startX; this.panY = ev.clientY - this.startY; this.updateTransform(); };
+                        const end = () => { this.isDragging=false; window.removeEventListener('mousemove', move); window.removeEventListener('mouseup', end); }; 
+                        window.addEventListener('mousemove', move); window.addEventListener('mouseup', end);
+                    }
+                },
+                handleTouchStart(e) {
+                    if (e.touches.length === 2) {
+                        this.isDragging = true;
+                        this.initialPinchDist = this.getDist(e.touches);
+                        this.initialZoom = this.zoomLevel;
+                        const cx = (e.touches[0].clientX + e.touches[1].clientX) / 2;
+                        const cy = (e.touches[0].clientY + e.touches[1].clientY) / 2;
+                        this.startX = cx - this.panX;
+                        this.startY = cy - this.panY;
+                    }
+                },
+                handleTouchMove(e) {
+                    if (e.touches.length === 2 && this.isDragging) {
+                        e.preventDefault();
+                        const currentDist = this.getDist(e.touches);
+                        const scale = currentDist / this.initialPinchDist;
+                        this.zoomLevel = Math.min(Math.max(this.initialZoom * scale, 0.5), 4);
+                        const cx = (e.touches[0].clientX + e.touches[1].clientX) / 2;
+                        const cy = (e.touches[0].clientY + e.touches[1].clientY) / 2;
+                        this.panX = cx - this.startX;
+                        this.panY = cy - this.startY;
+                        this.updateTransform();
+                    }
+                },
+                handleTouchEnd(e) { if (e.touches.length < 2) { this.isDragging = false; this.initialPinchDist = null; } },
+                getDist(touches) { return Math.hypot(touches[0].pageX - touches[1].pageX, touches[0].pageY - touches[1].pageY); },
+                zoomIn(){ this.zoomLevel=Math.min(this.zoomLevel*1.2, 4); this.updateTransform(); }, 
+                zoomOut(){ this.zoomLevel=Math.max(this.zoomLevel/1.2, 0.5); this.updateTransform(); }, 
+                resetZoom(){ this.zoomLevel=1; this.panX=0; this.panY=0; this.updateTransform(); },
+                updateTransform(){ if(this.$refs.floorplanContainer) this.$refs.floorplanContainer.style.transform=`translate(${this.panX}px, ${this.panY}px) scale(${this.zoomLevel})`; }
+            }));
+        });
+    </script>
+</body>
+</html>
